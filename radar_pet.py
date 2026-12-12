@@ -217,15 +217,27 @@ def buscar_por_palavras(perfil):
         cont[m] = cont.get(m, 0) + 1
     print(f"Buscador: {len(controles) + len(previa)} licitações achadas; {len(previa)} descartadas já no buscador "
           f"({', '.join(f'{k}: {v}' for k, v in sorted(cont.items(), key=lambda x: -x[1]))}).")
-    print(f"Abrindo {len(controles)} licitações (8 ao mesmo tempo)...")
-    registros = []
-    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+    print(f"Abrindo {len(controles)} licitações (4 ao mesmo tempo)...")
+    registros, falhou = [], []
+    with cf.ThreadPoolExecutor(max_workers=4) as ex:
         for n, (c, reg) in enumerate(zip(controles, ex.map(consulta_compra, controles)), 1):
             if reg:
                 reg.setdefault("numeroControlePNCP", c)
                 registros.append(reg)
+            else:
+                falhou.append(c)
             if n % 50 == 0:
                 print(f"  {n}/{len(controles)}")
+    # o PNCP às vezes recusa quando vê muitas consultas juntas: tenta de novo, uma por vez e com calma
+    if falhou:
+        print(f"  {len(falhou)} não abriram; tentando de novo uma por vez...")
+        for c in falhou:
+            time.sleep(1.5)
+            reg = consulta_compra(c)
+            if reg:
+                reg.setdefault("numeroControlePNCP", c)
+                registros.append(reg)
+        print(f"  abertas: {len(registros)} de {len(controles)}")
     # só as que ainda recebem proposta
     agora = agora_br().isoformat()
     return [r for r in registros if (r.get("dataEncerramentoProposta") or "9999") >= agora]
@@ -451,7 +463,7 @@ def ler_um_edital(a, perfil, anterior, forcar):
     return True
 
 
-def ler_editais(achados, perfil, anterior, forcar=False, paralelo=6):
+def ler_editais(achados, perfil, anterior, forcar=False, paralelo=4):
     """Lê itens e editais de várias licitações ao mesmo tempo; o que já foi analisado antes é reaproveitado."""
     print(f"Lendo itens e editais de {len(achados)} licitações ({paralelo} ao mesmo tempo)...")
     with cf.ThreadPoolExecutor(max_workers=paralelo) as ex:
