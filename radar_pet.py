@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-RADAR DE LICITAÇÕES PET - compras municipais e estaduais de produtos para pets
+RADAR DE LICITAÇÕES - compras municipais e estaduais de produtos PET e de ESCRITÓRIO/PAPELARIA
 
 O que faz (todo dia, pelo GitHub Actions):
   1. Consulta o PNCP (Portal Nacional de Contratações Públicas), onde todo órgão
@@ -138,7 +138,7 @@ def controle_de(hit):
 
 
 def buscar_por_palavras(perfil):
-    """Usa o buscador do PNCP (o mesmo do site pncp.gov.br) só com as palavras pet: bem mais rápido
+    """Usa o buscador do PNCP (o mesmo do site pncp.gov.br) só com as palavras dos nossos produtos (pet e escritório): bem mais rápido
     que ler todas as licitações abertas. Devolve None se o buscador não responder."""
     ufs = set(perfil["ufs"])
     controles, falhas, respostas = {}, 0, 0
@@ -172,7 +172,7 @@ def buscar_por_palavras(perfil):
     if not respostas:
         print("   o buscador do PNCP não respondeu")
         return None
-    print(f"Buscador: {len(controles)} licitações com palavras pet nos estados. Lendo os detalhes...")
+    print(f"Buscador: {len(controles)} licitações com palavras de interesse nos estados. Lendo os detalhes...")
     registros = []
     for n, c in enumerate(controles, 1):
         reg = consulta_compra(c)
@@ -305,7 +305,7 @@ def analisar(reg, perfil, municipios):
 
     objeto = " ".join((reg.get("objetoCompra") or "").split())
     texto = f'{objeto} {reg.get("informacaoComplementar") or ""}'
-    cats, motivo = ae.classificar_pet(texto, perfil)
+    cats, motivo = ae.classificar(texto, perfil)
     if motivo:
         return None, motivo
     o = ae.norm_palavras(objeto)
@@ -318,7 +318,7 @@ def analisar(reg, perfil, municipios):
     if srp and perfil.get("excluir_registro_de_precos"):
         return None, "registro de preços"
 
-    forca = "A" if any(f == "A" for f, _, _ in cats) else "B"
+    forca = "A" if any(f == "A" for f, *_ in cats) else "B"
     valor = float(reg.get("valorTotalEstimado") or 0)
     enc = reg.get("dataEncerramentoProposta") or ""
     try:
@@ -340,8 +340,9 @@ def analisar(reg, perfil, municipios):
         "modalidade": reg.get("modalidadeNome") or MODALIDADES.get(reg.get("modalidadeId"), ""),
         "numero": f'{reg.get("numeroCompra", "")}/{reg.get("anoCompra", "")}',
         "objeto": objeto, "valor": valor, "srp": srp, "forca": forca,
-        "categorias": "; ".join(sorted({n for _, n, _ in cats})),
-        "palavras": sorted({p for _, _, ps in cats for p in ps})[:8],
+        "categorias": "; ".join(sorted({c[1] for c in cats})),
+        "segmento": " + ".join(sorted({c[3] for c in cats}, key=lambda x: x != "Pet")),
+        "palavras": sorted({p for c in cats for p in c[2]})[:8],
         "abertura_iso": reg.get("dataAberturaProposta") or "", "encerramento_iso": enc,
         "alertas": "; ".join(alertas),
         "link_pncp": f'https://pncp.gov.br/app/editais/{cnpj}/{reg.get("anoCompra")}/{reg.get("sequencialCompra")}',
@@ -367,7 +368,7 @@ def renotar(a, perfil):
         alertas.append("provável exclusiva ME/EPP (até R$ 80 mil)")
     if r.get("valor_total") and r.get("valor_pet") and r["valor_pet"] / r["valor_total"] < 0.3:
         nota -= 10
-        alertas.append("maior parte dos itens não é pet")
+        alertas.append("maior parte dos itens é de outros produtos")
     a["nota"] = max(0, min(nota, 100))
     a["prioridade"] = prioridade(a["nota"])
     a["alertas"] = "; ".join(alertas)
@@ -415,14 +416,19 @@ def ordenar(achados):
                                 -a["nota"], a.get("encerramento_iso") or ""))
 
 
-def melhores(achados, n=10):
-    """As melhores para participar: compensa/avaliar, com pelo menos 2 dias para preparar."""
+def melhores(achados, n=8):
+    """As melhores para participar, até n de cada segmento (Pet e Escritório):
+    compensa/avaliar, com pelo menos 2 dias para preparar."""
     lim = (agora_br() + dt.timedelta(days=2)).isoformat()
     ok = [a for a in achados if (a.get("analise") or {}).get("veredito") in ("COMPENSA", "AVALIAR")
           and (a.get("encerramento_iso") or "") >= lim]
     ok.sort(key=lambda a: (-a["nota"] + (0 if a["analise"]["veredito"] == "COMPENSA" else 8),
                            a.get("encerramento_iso") or ""))
-    return ok[:n]
+    escolha = []
+    for seg in ("Pet", "Escritório"):
+        escolha += [a for a in ok if seg in (a.get("segmento") or "Pet") and a not in escolha][:n]
+    escolha.sort(key=ok.index)
+    return escolha
 
 
 # ------------------------------------------------------------------- saídas
@@ -454,16 +460,16 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
                         "valor_pet": f'{float(a.get("valor_pet") or 0):.2f}'.replace(".", ",")})
 
     # ---- melhores do dia (vira issue no GitHub)
-    L = [f"Busca de **{hoje}** · PNCP · compras **municipais e estaduais** de produtos pet em {', '.join(perfil['ufs'])} "
+    L = [f"Busca de **{hoje}** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em {', '.join(perfil['ufs'])} "
          f"a até **{perfil['raio_km']} km de {perfil['origem']['municipio']}**.", "",
-         f"{total_bruto} licitações abertas lidas → **{len(achados)} de produtos pet** "
+         f"{total_bruto} licitações abertas lidas → **{len(achados)} de produtos nossos** "
          f"({sum(1 for a in achados if a['novo'])} novas).", ""]
     if top:
         L += [f"## 🏆 As {len(top)} melhores para participar", ""]
         for i, a in enumerate(top, 1):
             an = a["analise"]
             v = "✅ Compensa" if an["veredito"] == "COMPENSA" else "⚠️ Avaliar"
-            L.append(f"### {i}. {a['municipio']} · nota {a['nota']} · {v}{' · 🆕' if a['novo'] else ''}")
+            L.append(f"### {i}. {a['municipio']} · {a.get('segmento', '')} · nota {a['nota']} · {v}{' · 🆕' if a['novo'] else ''}")
             L.append(f"**{a['objeto'][:220]}**")
             L.append(f"- {a['orgao']} ({a.get('esfera', '')}) · {a['modalidade']} {a['numero']} · plataforma: "
                      f"**{a.get('plataforma', '?')}**{' · registro de preços' if a.get('srp') else ''}")
@@ -494,7 +500,7 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
     campos_site = ("nota", "prioridade", "municipio", "km_estrada", "orgao", "unidade", "modalidade", "numero",
                    "objeto", "valor", "valor_pet", "srp", "categorias", "palavras", "encerramento_iso", "alertas",
                    "link_pncp", "link_sistema", "edital", "documentos", "controle_pncp", "analise", "itens", "novo",
-                   "esfera", "plataforma", "fonte")
+                   "esfera", "plataforma", "fonte", "segmento")
     site = {"atualizado": hoje, "raio_km": perfil["raio_km"], "ufs": perfil["ufs"],
             "origem": perfil["origem"]["municipio"], "analisadas": total_bruto, "contagem": contagem,
             "melhores": top_ids, "plataformas": plataformas, "itens": [{k: a.get(k) for k in campos_site} for a in achados]}
@@ -547,7 +553,7 @@ def converter_bll(item, perfil, cidades):
     objeto = " ".join((item.get("obj") or "").split())
     if not objeto:
         return None, "sem objeto"
-    cats, motivo = ae.classificar_pet(objeto, perfil)
+    cats, motivo = ae.classificar(objeto, perfil)
     if motivo:
         return None, motivo
     o = ae.norm_palavras(objeto)
@@ -566,7 +572,7 @@ def converter_bll(item, perfil, cidades):
     except ValueError:
         valor = 0.0
     srp = "registro de preco" in ae.norm(item.get("tipo", "") + " " + objeto)
-    forca = "A" if any(f == "A" for f, _, _ in cats) else "B"
+    forca = "A" if any(f == "A" for f, *_ in cats) else "B"
     fim = item.get("fim") or ""
     try:
         enc = dt.datetime.strptime(fim.strip()[:16], "%d/%m/%Y %H:%M").isoformat()
@@ -584,8 +590,9 @@ def converter_bll(item, perfil, cidades):
         "nota": nota, "prioridade": prioridade(nota), "esfera": esfera, "plataforma": "BLL Compras",
         "municipio": nome, "km_estrada": round(km), "orgao": promotor, "unidade": "",
         "modalidade": mod + " (BLL)", "numero": item.get("numero", ""), "objeto": objeto, "valor": valor,
-        "srp": srp, "forca": forca, "categorias": "; ".join(sorted({n for _, n, _ in cats})),
-        "palavras": sorted({p for _, _, ps in cats for p in ps})[:8], "encerramento_iso": enc,
+        "srp": srp, "forca": forca, "categorias": "; ".join(sorted({c[1] for c in cats})),
+        "segmento": " + ".join(sorted({c[3] for c in cats}, key=lambda x: x != "Pet")),
+        "palavras": sorted({p for c in cats for p in c[2]})[:8], "encerramento_iso": enc,
         "alertas": "; ".join(alertas), "link_pncp": "", "link_sistema": item.get("link", ""),
         "documentos": docs[:8], "edital": docs[0]["url"] if docs else "", "fonte": "BLL",
         "controle_pncp": "BLL|" + chave_dup(nome, item.get("numero", "")) + "|" + ae.norm(mod),
@@ -635,7 +642,7 @@ def manter_bll_anteriores(achados, anterior):
 
 # ------------------------------------------------------------------- principal
 def main():
-    ap = argparse.ArgumentParser(description="Radar de licitações pet (compras municipais e estaduais)")
+    ap = argparse.ArgumentParser(description="Radar de licitações pet e escritório")
     ap.add_argument("--saida", default=os.path.join(PASTA, "docs", "dados"))
     ap.add_argument("--entrada", help="(teste) JSON com registros do PNCP já baixados")
     ap.add_argument("--sem-editais", action="store_true", help="(teste) não baixa itens nem editais")
@@ -650,7 +657,7 @@ def main():
         perfil = json.load(f)
     municipios = carregar_municipios()
     anterior = carregar_anterior(args.saida)
-    print("Radar de licitações pet - compras municipais e estaduais")
+    print("Radar de licitações pet e escritório - compras municipais e estaduais")
 
     if args.reanalisar:
         with open(os.path.join(args.saida, "radar.json"), encoding="utf-8") as f:
@@ -676,7 +683,7 @@ def main():
     else:
         brutos = None
         if perfil.get("busca", "palavras") == "palavras" and not args.varredura:
-            print("Consultando o buscador do PNCP pelas palavras pet...")
+            print("Consultando o buscador do PNCP pelas palavras pet e de escritório...")
             brutos = buscar_por_palavras(perfil)
         if brutos is None:
             print("Varredura completa do PNCP (lenta)...")
@@ -711,7 +718,7 @@ def main():
     with open(vistos_arq, "w", encoding="utf-8") as f:
         json.dump(sorted(vistos | {a["controle_pncp"] for a in achados}), f)
 
-    print(f"\n{len(unicos)} licitações abertas lidas -> {len(achados)} de produtos pet ({len(novos)} novas).")
+    print(f"\n{len(unicos)} licitações abertas lidas -> {len(achados)} de produtos pet/escritório ({len(novos)} novas).")
     print("Descartes:", ", ".join(f"{k}: {v}" for k, v in sorted(contagem.items(), key=lambda x: -x[1])))
     for a in achados[:10]:
         v = (a.get("analise") or {}).get("veredito", "-")

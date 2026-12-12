@@ -19,7 +19,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,12 +59,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ -f docs/dados/melhores.md ] || exit 0
-          gh label create radar-pet --color E07A2F --description "Melhores licitações pet do dia" --force || true
+          gh label create radar-pet --color E07A2F --description "Melhores licitações do dia" --force || true
           for n in $(gh issue list --label radar-pet --state open --json number --jq '.[].number'); do
             gh issue close "$n" --comment "Substituída pela lista de hoje." || true
           done
           SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
           { echo "**Site:** $SITE"; echo; cat docs/dados/melhores.md; } > /tmp/corpo.md
           gh issue create --label radar-pet \
-            --title "🐾 Melhores licitações pet · $(TZ=America/Sao_Paulo date +'%d/%m/%Y')" \
+            --title "🐾✏️ Melhores licitações pet e escritório · $(TZ=America/Sao_Paulo date +'%d/%m/%Y')" \
             --body-file /tmp/corpo.md

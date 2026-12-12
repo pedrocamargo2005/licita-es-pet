@@ -5,7 +5,7 @@ ANÁLISE AUTOMÁTICA - "compensa participar?" (Radar Pet)
 Para cada licitação encontrada:
   1. Baixa a LISTA DE ITENS publicada no PNCP e separa o que é produto pet
      (ração, higiene, acessórios, medicamento veterinário): quantidade, valor unitário,
-     se o item é exclusivo ME/EPP e quanto do valor total é pet.
+     se o item é exclusivo ME/EPP e quanto do valor total é produto nosso (pet ou escritório).
   2. Baixa o edital / termo de referência (PDF, ZIP ou DOCX), lê o texto e confere:
        - exclusiva ME/EPP
        - amostra obrigatória, laudo de análise da ração
@@ -63,27 +63,36 @@ def tem(texto, lista):
     return achou
 
 
-def classificar_pet(texto_bruto, perfil):
-    """Devolve (categorias [(forca, nome, palavras)], motivo_descarte ou None)."""
+def classificar(texto_bruto, perfil):
+    """Categorias de produto de interesse (pet e escritório) no texto.
+    Devolve (categorias [(forca, nome, palavras, segmento)], motivo_descarte ou None)."""
     t = norm_palavras(texto_bruto)
     if tem(t, perfil["excluir_sempre"]):
-        return [], "não é pet"
-    contexto = tem(t, perfil["contexto_pet"])
+        return [], "descartado (leilão/credenciamento)"
+    for exp in perfil.get("ignorar_expressoes", []):
+        t = re.sub(r"(?<![a-z0-9])" + re.escape(norm_palavras(exp).strip()) + r"(?![a-z0-9])", " ", t)
+    contextos = {"Pet": tem(t, perfil.get("contexto_pet", [])),
+                 "Escritório": tem(t, perfil.get("contexto_escritorio", []))}
     cats = []
     for c in perfil["categorias"]:
-        hits = tem(t, c["palavras_pet"])
-        if contexto:
+        seg = c.get("segmento", "Pet")
+        hits = tem(t, c.get("palavras") or c.get("palavras_pet") or [])
+        if contextos.get(seg):
             hits += tem(t, c.get("palavras_com_contexto", []))
         if hits:
-            cats.append((c["forca"], c["nome"], hits))
+            cats.append((c["forca"], c["nome"], hits, seg))
+    if any(c[3] == "Pet" for c in cats):
+        caes_gatos = tem(t, [p for p in perfil["contexto_pet"] if not p.startswith(("veterinari", "uso veterinario"))])
+        if tem(t, perfil.get("animais_de_producao", [])) and not caes_gatos:
+            cats = [c for c in cats if c[3] != "Pet"]
+            if not cats:
+                return [], "animais de produção"
     if not cats:
-        return [], "sem produto pet"
-    caes_gatos = tem(t, [p for p in perfil["contexto_pet"] if p not in ("veterinario", "veterinaria",
-                                                                       "veterinarios", "veterinarias",
-                                                                       "uso veterinario")])
-    if tem(t, perfil.get("animais_de_producao", [])) and not caes_gatos:
-        return [], "animais de produção"
+        return [], "sem produto de interesse"
     return cats, None
+
+
+classificar_pet = classificar  # nome antigo
 
 
 def baixar(url, tentativas=3, headers=None):
@@ -231,10 +240,10 @@ def resumir_itens(itens, perfil):
         vu = float(it.get("valorUnitarioEstimado") or 0)
         vt = float(it.get("valorTotal") or 0) or qtd * vu
         total += vt
-        cats, _ = classificar_pet(desc + " " + str(it.get("informacaoComplementar") or ""), perfil)
+        cats, _ = classificar(desc + " " + str(it.get("informacaoComplementar") or ""), perfil)
         if not cats:
-            # item genérico ("ração 15 kg") dentro de compra que já é pet: conta se casar com contexto
-            cats, _ = classificar_pet("caes gatos " + desc, perfil)
+            # item genérico ("ração 15 kg", "caneta azul") dentro de compra que já é do segmento
+            cats, _ = classificar("caes gatos material de expediente escolar " + desc, perfil)
             cats = [c for c in cats if c[0] == "A"]       # só ração/higiene/acessório genérico
             if not cats or (it.get("materialOuServico") == "S"):
                 continue
@@ -439,17 +448,17 @@ def pontos_gerais(item, perfil):
     r = item.get("itens") or {}
     if r.get("n_itens"):
         share = (r["valor_pet"] / r["valor_total"]) if r.get("valor_total") else (r["n_pet"] / r["n_itens"])
-        txt = (f"{r['n_pet']} de {r['n_itens']} itens são pet"
+        txt = (f"{r['n_pet']} de {r['n_itens']} itens são dos nossos produtos"
                + (f" ({reais(r['valor_pet'])}, {round(share * 100)}% do valor)" if r.get("valor_total") else "") + ".")
         if r["n_pet"] == 0:
-            pts.append({"nivel": "bloqueio", "texto": "Nenhum item da lista do PNCP é produto pet.", "trecho": ""})
+            pts.append({"nivel": "bloqueio", "texto": "Nenhum item da lista do PNCP é produto pet ou de escritório.", "trecho": ""})
         elif share < 0.3:
-            pts.append({"nivel": "alerta", "texto": txt + " A maior parte não é pet: só compensa se der para cotar "
+            pts.append({"nivel": "alerta", "texto": txt + " A maior parte é de outros produtos: só compensa se der para cotar "
                                                           "por item/lote.", "trecho": ""})
         else:
             pts.append({"nivel": "ok", "texto": txt, "trecho": ""})
         if r.get("exclusivos_me"):
-            pts.append({"nivel": "ok", "texto": f"{r['exclusivos_me']} item(ns) pet exclusivo(s) para ME/EPP.",
+            pts.append({"nivel": "ok", "texto": f"{r['exclusivos_me']} item(ns) nosso(s) exclusivo(s) para ME/EPP.",
                         "trecho": ""})
     return pts
 
