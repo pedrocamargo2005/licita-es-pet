@@ -1,16 +1,194 @@
+incorrect startxref pointer(3)
 Radar de licitações pet e escritório - compras municipais e estaduais
-BLL: 12 processos lidos, 12 novos que não estavam no PNCP.
-Lendo itens e editais de 17 licitações (6 ao mesmo tempo)...
-  6/17 Santos/SP                    COMPENSA
-  7/17 Araçatuba/SP                 COMPENSA
-  8/17 Catalão/GO                   AVALIAR
-  9/17 São Sebastião da Grama/SP    AVALIAR
-  10/17 Matos Costa/SC               AVALIAR
-  11/17 Cafeara/PR                   AVALIAR
-  12/17 Rosário do Ivaí/PR           AVALIAR
-  13/17 Nova Londrina/PR             AVALIAR
-  14/17 Parapuã/SP                   AVALIAR
-  15/17 Alto Piquiri/PR              AVALIAR
-  16/17 Itobi/SP                     AVALIAR
-  17/17 Bela Vista do Toldo/SC       AVALIAR
-Reanálise concluída: 11 licitações.
+Consultando o buscador do PNCP pelas palavras pet e de escritório...
+  busca 'racoes' pág. 1: 21 resultados (total 21)
+  busca 'pet' pág. 1: 100 resultados (total 503)
+  busca 'pet' pág. 2: 100 resultados (total 503)
+  busca 'pet' pág. 3: 100 resultados (total 503)
+  busca 'pet' pág. 4: 100 resultados (total 503)
+  busca 'pet' pág. 5: 100 resultados (total 503)
+  busca 'gatos' pág. 1: 100 resultados (total 360)
+  busca 'felinos' pág. 1: 100 resultados (total 138)
+  busca 'felinos' pág. 2: 38 resultados (total 138)
+  busca 'caninos' pág. 1: 100 resultados (total 182)
+  busca 'coleira' pág. 1: 14 resultados (total 14)
+  busca 'coleiras' pág. 1: 14 resultados (total 14)
+  busca 'zoonoses' pág. 1: 58 resultados (total 58)
+  busca 'bem estar animal' pág. 1: 100 resultados (total 170)
+  busca 'protecao animal' pág. 1: 100 resultados (total 146)
+  busca 'areia higienica' pág. 1: 100 resultados (total 395)
+  busca 'tapete higienico' pág. 1: 92 resultados (total 92)
+  busca 'antipulgas' pág. 1: 7 resultados (total 7)
+  busca 'caixa de transporte' pág. 1: 100 resultados (total 1239)
+  busca 'focinheira' pág. 1: 9 resultados (total 9)
+  busca 'material de escritorio' pág. 1: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 2: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 3: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 4: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 5: 84 resultados (total 484)
+  busca 'material de expediente' pág. 1: 100 resultados (total 217)
+  busca 'material de expediente' pág. 2: 100 resultados (total 217)
+  busca 'material de expediente' pág. 3: 17 resultados (total 217)
+  busca 'papelaria' pág. 1: 100 resultados (total 2135)
+  busca 'papelaria' pág. 2: 100 resultados (total 2135)
+  busca 'papelaria' pág. 3: 100 resultados (total 2135)
+  busca 'papelaria' pág. 4: 100 resultados (total 2135)
+  busca 'papelaria' pág. 5: 100 resultados (total 2135)
+  busca 'papelaria' pág. 6: 100 resultados (total 2135)
+  busca 'papelaria' pág. 7: 100 resultados (total 2135)
+  busca 'kit escolar' pág. 1: 100 resultados (total 394)
+  busca 'kit escolar' pág. 2: 100 resultados (total 394)
+  busca 'kit escolar' pág. 3: 100 resultados (total 394)
+  busca 'toner' pág. 1: 100 resultados (total 219)
+  busca 'toner' pág. 2: 100 resultados (total 219)
+  busca 'cachorro' pág. 1: 100 resultados (total 388)
+  busca 'gato' pág. 1: 100 resultados (total 360)
+  busca 'gato' pág. 2: 100 resultados (total 360)
+  busca 'gato' pág. 3: 100 resultados (total 360)
+  busca 'gato' pág. 4: 60 resultados (total 360)
+  busca 'cao' pág. 1: 100 resultados (total 145)
+  busca 'cao' pág. 2: 45 resultados (total 145)
+  busca 'cadela' pág. 1: 26 resultados (total 26)
+  busca 'canina' pág. 1: 100 resultados (total 182)
+  busca 'felina' pág. 1: 100 resultados (total 138)
+  busca 'felina' pág. 2: 38 resultados (total 138)
+  busca 'animais domesticos' pág. 1: 66 resultados (total 66)
+  busca 'canil municipal' pág. 1: 30 resultados (total 30)
+  busca 'centro de zoonoses' pág. 1: 15 resultados (total 15)
+  busca 'racao canina' pág. 1: 9 resultados (total 9)
+  busca 'racao felina' pág. 1: 6 resultados (total 6)
+  busca 'areia para gatos' pág. 1: 61 resultados (total 61)
+  busca 'pet shop' pág. 1: 12 resultados (total 12)
+  busca 'materiais de expediente' pág. 1: 100 resultados (total 190)
+  busca 'materiais de expediente' pág. 2: 90 resultados (total 190)
+  busca 'material de papelaria' pág. 1: 100 resultados (total 1495)
+  busca 'canetas' pág. 1: 100 resultados (total 807)
+  busca 'canetas' pág. 2: 100 resultados (total 807)
+  busca 'canetas' pág. 3: 100 resultados (total 807)
+  busca 'canetas' pág. 4: 100 resultados (total 807)
+  busca 'canetas' pág. 5: 100 resultados (total 807)
+  busca 'caderno' pág. 1: 100 resultados (total 353)
+  busca 'papel sulfite a4' pág. 1: 100 resultados (total 222)
+  busca 'papel sulfite a4' pág. 2: 100 resultados (total 222)
+  busca 'papel sulfite a4' pág. 3: 22 resultados (total 222)
+  busca 'grampeador' pág. 1: 100 resultados (total 264)
+  busca 'pasta' pág. 1: 100 resultados (total 1080)
+  busca 'pasta' pág. 2: 100 resultados (total 1080)
+  busca 'envelope' pág. 1: 100 resultados (total 664)
+  busca 'suprimentos de informatica' pág. 1: 56 resultados (total 56)
+Buscador: 1820 licitações com palavras de interesse nos estados. Lendo os detalhes...
+  50/1820
+  100/1820
+  150/1820
+  200/1820
+  250/1820
+  300/1820
+  350/1820
+  400/1820
+  450/1820
+  500/1820
+  550/1820
+  600/1820
+  650/1820
+  700/1820
+  750/1820
+  800/1820
+  850/1820
+  900/1820
+  950/1820
+  1000/1820
+  1050/1820
+  1100/1820
+  1150/1820
+  1200/1820
+  1250/1820
+  1300/1820
+  1350/1820
+  1400/1820
+  1450/1820
+  1500/1820
+  1550/1820
+  1600/1820
+  1650/1820
+  1700/1820
+  1750/1820
+  1800/1820
+BLL: 0 processos lidos, 0 novos que não estavam no PNCP.
+Lendo itens e editais de 70 licitações...
+  1/70 Curitiba/PR                  AVALIAR
+  3/70 Brasília/DF                  AVALIAR
+  4/70 Brasília/DF                  AVALIAR
+  5/70 Timbó/SC                     AVALIAR
+  6/70 Arantina/MG                  AVALIAR
+  7/70 Califórnia/PR                AVALIAR
+  10/70 Lucélia/SP                   AVALIAR
+  13/70 Campinas/SP                  AVALIAR
+  14/70 Volta Grande/MG              AVALIAR
+  15/70 Belo Horizonte/MG            AVALIAR
+  16/70 Guanhães/MG                  COMPENSA
+  17/70 Tabuleiro/MG                 LER EDITAL
+  18/70 Posse/GO                     AVALIAR
+  19/70 Parapuã/SP                   AVALIAR
+  20/70 Renascença/PR                AVALIAR
+  21/70 Ribeirão Preto/SP            AVALIAR
+  22/70 Rio de Janeiro/RJ            AVALIAR
+  23/70 Itaperuçu/PR                 NÃO COMPENSA
+  24/70 Brasília/DF                  AVALIAR
+  25/70 Pirapora/MG                  AVALIAR
+  26/70 Campo Mourão/PR              AVALIAR
+  27/70 Curitiba/PR                  AVALIAR
+  28/70 Ubarana/SP                   AVALIAR
+  29/70 Florianópolis/SC             AVALIAR
+  30/70 São José do Rio Preto/SP     AVALIAR
+  31/70 São Paulo/SP                 AVALIAR
+  32/70 Itamarandiba/MG              COMPENSA
+  33/70 Atibaia/SP                   COMPENSA
+  34/70 Uberaba/MG                   NÃO COMPENSA
+  35/70 Carangola/MG                 LER EDITAL
+  36/70 Santos/SP                    AVALIAR
+  37/70 Januária/MG                  AVALIAR
+  38/70 Lagoa Formosa/MG             AVALIAR
+  39/70 Palmeiras de Goiás/GO        AVALIAR
+  40/70 Ibaté/SP                     COMPENSA
+  41/70 Araçatuba/SP                 COMPENSA
+  42/70 São Bernardino/SC            COMPENSA
+  43/70 Esmeraldas/MG                LER EDITAL
+  44/70 Iguatama/MG                  AVALIAR
+  45/70 Belo Horizonte/MG            AVALIAR
+  46/70 São Sebastião da Grama/SP    AVALIAR
+  47/70 Vassouras/RJ                 LER EDITAL
+  48/70 Castelo/ES                   AVALIAR
+  49/70 São Paulo/SP                 LER EDITAL
+  50/70 Contagem/MG                  AVALIAR
+  51/70 Laranjal Paulista/SP         AVALIAR
+  52/70 Perdizes/MG                  AVALIAR
+  53/70 Monte Carmelo/MG             COMPENSA
+  54/70 Coronel Fabriciano/MG        AVALIAR
+  55/70 Itajaí/SC                    NÃO COMPENSA
+  56/70 Santo André/SP               AVALIAR
+  57/70 Resende/RJ                   AVALIAR
+  59/70 Viçosa/MG                    AVALIAR
+  60/70 Itobi/SP                     AVALIAR
+  61/70 São José dos Campos/SP       AVALIAR
+  62/70 Belo Horizonte/MG            AVALIAR
+  63/70 Queiroz/SP                   AVALIAR
+  64/70 Matos Costa/SC               AVALIAR
+  65/70 Presidente Castelo Branco/PR AVALIAR
+  66/70 Oliveira Fortes/MG           AVALIAR
+  67/70 Curitiba/PR                  AVALIAR
+  68/70 Cravinhos/SP                 COMPENSA
+  69/70 São Paulo/SP                 AVALIAR
+  70/70 Campo Largo/PR               AVALIAR
+
+1817 licitações abertas lidas -> 53 de produtos pet/escritório (64 novas).
+Descartes: sem produto de interesse: 1133, fora do raio: 210, esfera fora (federal/sem órgão): 187, registro de preços: 185, ok: 70, descartado (leilão/credenciamento): 28, serviço (não é compra): 19, animais de produção: 2
+  [ 88] COMPENSA      Cravinhos/SP                      R$ 9.968,02  Aquisição de tecido tensionato, materiais de papelaria e ser
+  [ 83] COMPENSA      Ibaté/SP                         R$ 21.950,00  Bobinas térmicas, destinadas à emissão de faturas de consumo
+  [ 83] COMPENSA      Araçatuba/SP                     R$ 21.760,00  Aquisição de Materiais de Expediente: 1000 (um) mil Resmas c
+  [ 70] COMPENSA      Atibaia/SP                        R$ 2.160,44  DISPENSABILIDADE 107/2026 - AQUISIÇÃO DE MATERIAIS DE ESCRIT
+  [ 54] COMPENSA      Guanhães/MG                     não informado  Aquisição de material de escritório, cantina, recarga de gás
+  [ 54] COMPENSA      Itamarandiba/MG                 não informado  CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) NA PRESTAÇÃO DE S
+  [ 51] COMPENSA      Monte Carmelo/MG                R$ 818.975,00  REFERE-SE AO PROCESSO DE SELEÇÃO E CREDENCIAMENTO DE EMPRESA
+  [ 90] AVALIAR       São José do Rio Preto/SP         R$ 81.396,98  AQUISIÇÃO DE MATERIAIS DE ESCRITÓRIO E SUPRIMENTOS DE INFORM
+  [ 88] AVALIAR       Iguatama/MG                      R$ 27.960,00  [LICITANET] - CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE KIT M
+  [ 83] AVALIAR       Queiroz/SP                      R$ 254.475,80  AQUISIÇÃO DE MATERIAIS ESCOLARES PARA DISTRIBUIÇÃO AOS ALUNO

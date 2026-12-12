@@ -24,6 +24,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
+          ref: main  # sempre os dados mais novos (evita uma rodada da fila publicar dados velhos)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
