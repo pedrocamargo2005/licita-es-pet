@@ -623,7 +623,11 @@
     "alienacao",
     "doacao de animais",
     "credenciamento de clinicas",
-    "credenciamento de clinica"
+    "credenciamento de clinica",
+    "credenciamento",
+    "servicos medico veterinarios",
+    "servico medico veterinario",
+    "servicos veterinarios"
   ],
   "_excluir_sempre": "Descarta a licitação inteira.",
   "ignorar_expressoes": [
