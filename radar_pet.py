@@ -24,6 +24,7 @@ Tudo que é ajustável (raio, estados, valores, palavras) fica no perfil.json.
 """
 
 import argparse
+import concurrent.futures as cf
 import csv
 import datetime as dt
 import json
@@ -137,11 +138,45 @@ def controle_de(hit):
     return None
 
 
+def texto_do_hit(h):
+    for k in ("description", "descricao", "objeto", "objeto_compra", "title", "titulo"):
+        v = h.get(k)
+        if isinstance(v, str) and len(v) > 20:
+            return v
+    return ""
+
+
+def filtrar_hit(h, perfil, cidades):
+    """Descarta pelo próprio resultado do buscador (sem abrir a licitação): estado, esfera, distância e objeto."""
+    uf = (h.get("uf") or "").upper()
+    if uf and uf not in set(perfil["ufs"]):
+        return "fora dos estados"
+    esf = (h.get("esfera_id") or h.get("esferaId") or "").upper()
+    if esf == "F":
+        return "esfera fora (federal/sem órgão)"
+    mun = h.get("municipio_nome") or h.get("municipioNome") or h.get("municipio") or ""
+    if isinstance(mun, str) and mun and uf:
+        m = cidades.get(ae.norm(mun).replace("'", "").upper() + "-" + uf)
+        if m and float(m["km_linha_reta"]) * perfil["fator_estrada"] > perfil["raio_km"]:
+            return "fora do raio"
+    tx = texto_do_hit(h)
+    if tx:
+        cats, motivo = ae.classificar(tx, perfil)
+        if motivo:
+            return motivo
+        o = ae.norm_palavras(tx)
+        if perfil.get("excluir_registro_de_precos") and ae.tem(o, ["registro de preco", "registro de precos"]):
+            return "registro de preços"
+    return None
+
+
 def buscar_por_palavras(perfil):
     """Usa o buscador do PNCP (o mesmo do site pncp.gov.br) só com as palavras dos nossos produtos (pet e escritório): bem mais rápido
-    que ler todas as licitações abertas. Devolve None se o buscador não responder."""
-    ufs = set(perfil["ufs"])
-    controles, falhas, respostas = {}, 0, 0
+    que ler todas as licitações abertas. Já descarta pelo próprio resultado o que está fora do raio, é de outro
+    produto ou é registro de preços, e só abre o resto (várias ao mesmo tempo). Devolve None se o buscador não responder."""
+    cidades = indice_cidades()
+    controles, falhas, respostas, previa = {}, 0, 0, {}
+    mostrou = False
     for termo in perfil.get("palavras_busca", []):
         pag = 1
         while pag <= 30:
@@ -157,31 +192,40 @@ def buscar_por_palavras(perfil):
                 break
             respostas += 1
             itens = resp.get("items") or []
+            if itens and not mostrou:
+                print("   campos do buscador:", ", ".join(sorted(itens[0].keys())))
+                mostrou = True
             for h in itens:
-                uf = (h.get("uf") or "").upper()
-                if uf and uf not in ufs:
-                    continue
                 c = controle_de(h)
-                if c:
+                if not c or c in controles or c in previa:
+                    continue
+                motivo = filtrar_hit(h, perfil, cidades)
+                if motivo:
+                    previa[c] = motivo
+                else:
                     controles[c] = h
             print(f"  busca '{termo}' pág. {pag}: {len(itens)} resultados (total {resp.get('total', '?')})")
             if len(itens) < 100:
                 break
             pag += 1
-            time.sleep(0.6)
+            time.sleep(0.4)
     if not respostas:
         print("   o buscador do PNCP não respondeu")
         return None
-    print(f"Buscador: {len(controles)} licitações com palavras de interesse nos estados. Lendo os detalhes...")
+    cont = {}
+    for m in previa.values():
+        cont[m] = cont.get(m, 0) + 1
+    print(f"Buscador: {len(controles) + len(previa)} licitações achadas; {len(previa)} descartadas já no buscador "
+          f"({', '.join(f'{k}: {v}' for k, v in sorted(cont.items(), key=lambda x: -x[1]))}).")
+    print(f"Abrindo {len(controles)} licitações (8 ao mesmo tempo)...")
     registros = []
-    for n, c in enumerate(controles, 1):
-        reg = consulta_compra(c)
-        if reg:
-            reg.setdefault("numeroControlePNCP", c)
-            registros.append(reg)
-        if n % 50 == 0:
-            print(f"  {n}/{len(controles)}")
-        time.sleep(0.3)
+    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+        for n, (c, reg) in enumerate(zip(controles, ex.map(consulta_compra, controles)), 1):
+            if reg:
+                reg.setdefault("numeroControlePNCP", c)
+                registros.append(reg)
+            if n % 50 == 0:
+                print(f"  {n}/{len(controles)}")
     # só as que ainda recebem proposta
     agora = agora_br().isoformat()
     return [r for r in registros if (r.get("dataEncerramentoProposta") or "9999") >= agora]
@@ -386,28 +430,37 @@ def carregar_anterior(saida):
     return {}
 
 
-def ler_editais(achados, perfil, anterior, forcar=False):
-    print(f"Lendo itens e editais de {len(achados)} licitações...")
-    for n, a in enumerate(achados, 1):
-        ant = anterior.get(a["controle_pncp"]) or {}
-        if a.get("fonte") == "BLL":
-            a.setdefault("documentos", [])
-        elif ant.get("documentos"):
-            a["documentos"] = ant["documentos"]
-        else:
-            a["documentos"] = (buscar_arquivos(a["controle_pncp"]) or [])[:8]
-            time.sleep(0.4)
-        a["edital"] = a["documentos"][0]["url"] if a["documentos"] else ""
-        if not forcar and ant.get("analise") and len(ant.get("documentos") or []) == len(a["documentos"]):
-            a["analise"], a["itens"], a["valor_pet"] = ant["analise"], ant.get("itens"), ant.get("valor_pet")
-        else:
-            try:
-                a["analise"] = ae.analisar_item(a, perfil)
-            except Exception as e:  # um edital ruim não derruba a rodada
-                print(f"   aviso: análise de {a['controle_pncp']} falhou: {e}")
-                a["analise"] = {"veredito": "LER EDITAL", "lidos": [], "pontos": [
-                    {"nivel": "conferir", "texto": "A análise automática falhou; ler o edital.", "trecho": ""}]}
-            print(f"  {n}/{len(achados)} {a['municipio']:<28} {a['analise']['veredito']}")
+def ler_um_edital(a, perfil, anterior, forcar):
+    ant = anterior.get(a["controle_pncp"]) or {}
+    if a.get("fonte") == "BLL":
+        a.setdefault("documentos", [])
+    elif ant.get("documentos"):
+        a["documentos"] = ant["documentos"]
+    else:
+        a["documentos"] = (buscar_arquivos(a["controle_pncp"]) or [])[:8]
+    a["edital"] = a["documentos"][0]["url"] if a["documentos"] else ""
+    if not forcar and ant.get("analise") and len(ant.get("documentos") or []) == len(a["documentos"]):
+        a["analise"], a["itens"], a["valor_pet"] = ant["analise"], ant.get("itens"), ant.get("valor_pet")
+        return False
+    try:
+        a["analise"] = ae.analisar_item(a, perfil)
+    except Exception as e:  # um edital ruim não derruba a rodada
+        print(f"   aviso: análise de {a['controle_pncp']} falhou: {e}")
+        a["analise"] = {"veredito": "LER EDITAL", "lidos": [], "pontos": [
+            {"nivel": "conferir", "texto": "A análise automática falhou; ler o edital.", "trecho": ""}]}
+    return True
+
+
+def ler_editais(achados, perfil, anterior, forcar=False, paralelo=6):
+    """Lê itens e editais de várias licitações ao mesmo tempo; o que já foi analisado antes é reaproveitado."""
+    print(f"Lendo itens e editais de {len(achados)} licitações ({paralelo} ao mesmo tempo)...")
+    with cf.ThreadPoolExecutor(max_workers=paralelo) as ex:
+        futuros = {ex.submit(ler_um_edital, a, perfil, anterior, forcar): a for a in achados}
+        for n, fu in enumerate(cf.as_completed(futuros), 1):
+            a = futuros[fu]
+            if fu.result():
+                print(f"  {n}/{len(achados)} {a['municipio']:<28} {a['analise']['veredito']}")
+    for a in achados:
         renotar(a, perfil)
 
 

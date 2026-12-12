@@ -33,15 +33,15 @@ jobs:
         if: github.event_name != 'push' || hashFiles('docs/dados/radar.json') == ''
         run: |
           mkdir -p docs/dados
-          python radar_pet.py --saida docs/dados --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+          python -u radar_pet.py --saida docs/dados --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
       - name: Reanálise (mudou o robô/perfil) ou varredura do BLL (só os novos)
         if: github.event_name == 'push' && hashFiles('docs/dados/radar.json') != ''
         run: |
           MUDOU=$(git diff --name-only HEAD~1 HEAD)
           if echo "$MUDOU" | grep -qE "radar_pet.py|analise_edital.py|perfil.json"; then
-            python radar_pet.py --saida docs/dados --reanalisar --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+            python -u radar_pet.py --saida docs/dados --reanalisar --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
           else
-            python radar_pet.py --saida docs/dados --reanalisar --so-novos --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+            python -u radar_pet.py --saida docs/dados --reanalisar --so-novos --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
           fi
       - name: Publicar no site
         if: always()

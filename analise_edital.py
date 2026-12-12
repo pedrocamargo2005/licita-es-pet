@@ -484,13 +484,22 @@ def analisar_item(item, perfil, baixar_itens=True):
                 item["valor_pet"] = item["itens"]["valor_pet"]
     docs = item.get("documentos") or []
     textos, lidos = [], []
-    for d in docs[:3]:
+    # só o que interessa (edital e termo de referência), no máximo 2 documentos; para quando já tem texto bastante
+    pular = ["planilha", "mapa de preco", "cotacao", "orcamento", "estudo tecnico", "etp", "publicacao", "extrato",
+             "parecer", "portaria", "minuta de contrato", "contrato", "ata ", "recibo", "comprovante",
+             "pesquisa de preco", "dfd", "documento de formalizacao"]
+    def serve(d):
+        t = norm(d.get("titulo", "")) + " "
+        return "edital" in t or "termo de referencia" in t or not any(p in t for p in pular)
+    escolhidos = [d for d in docs if serve(d)] or docs[:1]
+    for d in escolhidos[:2]:
         dados = baixar(d["url"])
         tx = texto_de(dados, d.get("titulo", ""))
         if len(tx.strip()) > 500:
             textos.append(tx)
             lidos.append(d.get("titulo", "documento"))
-        time.sleep(0.5)
+        if sum(len(x) for x in textos) > 60000:
+            break
     t = norm("\n".join(textos))
     leu = len(t) > 2000
     srp, pontos = analisar_texto(t, item, perfil) if leu else (False, [])
