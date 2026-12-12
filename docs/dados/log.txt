@@ -6,98 +6,28 @@ Consultando o buscador do PNCP pelas palavras pet e de escritório...
   busca 'pet' pág. 1: 100 resultados (total 503)
   busca 'caes' pág. 1: 100 resultados (total 279)
   busca 'caes' pág. 2: 100 resultados (total 279)
-  busca 'gatos' pág. 1: 100 resultados (total 358)
+  busca 'caes' pág. 3: 79 resultados (total 279)
   busca 'felinos' pág. 1: 100 resultados (total 136)
-  busca 'felinos' pág. 2: 36 resultados (total 136)
   busca 'caninos' pág. 1: 100 resultados (total 180)
   busca 'caninos' pág. 2: 80 resultados (total 180)
   busca 'coleira' pág. 1: 14 resultados (total 14)
   busca 'coleiras' pág. 1: 14 resultados (total 14)
   busca 'canil' pág. 1: 38 resultados (total 38)
-  busca 'zoonoses' pág. 1: 58 resultados (total 58)
   busca 'veterinario' pág. 1: 100 resultados (total 359)
-  busca 'veterinarios' pág. 1: 100 resultados (total 359)
-  busca 'veterinarios' pág. 2: 100 resultados (total 359)
-  busca 'veterinarios' pág. 3: 100 resultados (total 359)
+  busca 'veterinario' pág. 2: 100 resultados (total 359)
+  busca 'veterinario' pág. 3: 100 resultados (total 359)
   busca 'veterinaria' pág. 1: 100 resultados (total 275)
   busca 'veterinaria' pág. 2: 100 resultados (total 275)
-  busca 'veterinaria' pág. 3: 75 resultados (total 275)
   busca 'animais' pág. 1: 100 resultados (total 695)
-  busca 'vacina antirrabica' pág. 1: 35 resultados (total 35)
-  busca 'caixa de transporte' pág. 1: 100 resultados (total 1239)
+  busca 'animais' pág. 2: 100 resultados (total 695)
+  busca 'bem estar animal' pág. 1: 100 resultados (total 170)
+  busca 'bem estar animal' pág. 2: 70 resultados (total 170)
+  busca 'protecao animal' pág. 1: 100 resultados (total 146)
+  busca 'protecao animal' pág. 2: 46 resultados (total 146)
+  busca 'areia higienica' pág. 1: 100 resultados (total 394)
+  busca 'areia higienica' pág. 2: 100 resultados (total 394)
+  busca 'areia higienica' pág. 3: 100 resultados (total 394)
+  busca 'tapete higienico' pág. 1: 91 resultados (total 91)
+  busca 'vermifugo' pág. 1: 28 resultados (total 28)
   busca 'focinheira' pág. 1: 9 resultados (total 9)
   busca 'petiscos' pág. 1: 10 resultados (total 10)
-  busca 'material de escritorio' pág. 1: 100 resultados (total 484)
-  busca 'papelaria' pág. 1: 100 resultados (total 2134)
-  busca 'material escolar' pág. 1: 100 resultados (total 903)
-  busca 'material escolar' pág. 2: 100 resultados (total 903)
-  busca 'kit escolar' pág. 1: 100 resultados (total 394)
-  busca 'caneta' pág. 1: 100 resultados (total 808)
-  busca 'caneta' pág. 2: 100 resultados (total 808)
-  busca 'caneta' pág. 3: 100 resultados (total 808)
-  busca 'papel a4' pág. 1: 100 resultados (total 571)
-  busca 'cachorro' pág. 1: 100 resultados (total 388)
-  busca 'gato' pág. 1: 100 resultados (total 358)
-  busca 'cadela' pág. 1: 24 resultados (total 24)
-  busca 'animal domestico' pág. 1: 100 resultados (total 226)
-  busca 'abrigo de animais' pág. 1: 37 resultados (total 37)
-  busca 'centro de zoonoses' pág. 1: 15 resultados (total 15)
-  busca 'racao canina' pág. 1: 9 resultados (total 9)
-  busca 'racao felina' pág. 1: 6 resultados (total 6)
-  busca 'shampoo veterinario' pág. 1: 8 resultados (total 8)
-  busca 'medicamentos veterinarios' pág. 1: 100 resultados (total 257)
-  busca 'medicamentos veterinarios' pág. 2: 100 resultados (total 257)
-  busca 'pet shop' pág. 1: 12 resultados (total 12)
-  busca 'materiais de escritorio' pág. 1: 100 resultados (total 376)
-  busca 'materiais de escritorio' pág. 2: 100 resultados (total 376)
-  busca 'materiais de escritorio' pág. 3: 100 resultados (total 376)
-  busca 'materiais de escritorio' pág. 4: 76 resultados (total 376)
-  busca 'canetas' pág. 1: 100 resultados (total 808)
-  busca 'caderno' pág. 1: 100 resultados (total 354)
-  busca 'caderno' pág. 2: 100 resultados (total 354)
-  busca 'caderno' pág. 3: 100 resultados (total 354)
-  busca 'caderno' pág. 4: 54 resultados (total 354)
-  busca 'papel sulfite a4' pág. 1: 100 resultados (total 222)
-  busca 'grampeador' pág. 1: 100 resultados (total 264)
-  busca 'envelope' pág. 1: 100 resultados (total 664)
-  busca 'envelope' pág. 2: 100 resultados (total 664)
-  busca 'suprimentos de informatica' pág. 1: 56 resultados (total 56)
-Buscador: 2165 licitações achadas; 2048 descartadas já no buscador (fora dos estados: 853, sem produto de interesse: 789, fora do raio: 161, registro de preços: 114, esfera fora (federal/sem órgão): 92, descartado (leilão/credenciamento): 36, animais de produção: 3).
-Abrindo 117 licitações (8 ao mesmo tempo)...
-  50/117
-  100/117
-BLL: 12 processos lidos, 12 novos que não estavam no PNCP.
-Lendo itens e editais de 37 licitações (6 ao mesmo tempo)...
-  7/37 Santa Branca/SP              AVALIAR
-  8/37 Lucélia/SP                   AVALIAR
-  20/37 Descalvado/SP                AVALIAR
-  21/37 Curitiba/PR                  AVALIAR
-  22/37 Juiz de Fora/MG              NÃO COMPENSA
-  23/37 Santos/SP                    COMPENSA
-  24/37 Santo André/SP               AVALIAR
-  25/37 Campinas/SP                  AVALIAR
-  26/37 Araçatuba/SP                 COMPENSA
-  27/37 Catalão/GO                   AVALIAR
-  28/37 Rosário do Ivaí/PR           AVALIAR
-  29/37 São Sebastião da Grama/SP    AVALIAR
-  30/37 Nova Londrina/PR             AVALIAR
-  31/37 Matos Costa/SC               AVALIAR
-  32/37 Cafeara/PR                   AVALIAR
-  33/37 Alto Piquiri/PR              AVALIAR
-  34/37 Itobi/SP                     AVALIAR
-  35/37 Parapuã/SP                   AVALIAR
-  36/37 Bela Vista do Toldo/SC       AVALIAR
-  37/37 Ubarana/SP                   AVALIAR
-
-46 licitações abertas lidas -> 25 de produtos pet/escritório (19 novas).
-Descartes: ok: 25, registro de preços: 17, serviço (não é compra): 13, BLL ok: 12, esfera fora (federal/sem órgão): 2, sem produto de interesse: 1
-  [ 64] COMPENSA      Araçatuba/SP                    não informado  Aquisição de Materiais de Expediente: 1000 (um) mil Resmas c
-  [ 63] COMPENSA      Santos/SP                       não informado  Aquisição, em lote único e parcela única, de PAPEL SULFITE T
-  [ 54] COMPENSA      Guanhães/MG                     não informado  Aquisição de material de escritório, cantina, recarga de gás
-  [ 51] COMPENSA      Monte Carmelo/MG                R$ 818.975,00  REFERE-SE AO PROCESSO DE SELEÇÃO E CREDENCIAMENTO DE EMPRESA
-  [ 83] AVALIAR       Itobi/SP                         R$ 71.675,09  AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E PEDAGÓGICO PARA ATEND
-  [ 82] AVALIAR       Jundiaí/SP                        R$ 4.082,14  AQUISIÇÃO DE BRINQUEDO KONG PARA ADESTRAMENTO DE CÃES - SMSP
-  [ 82] AVALIAR       Belo Horizonte/MG                R$ 12.032,63  Aquisição de materiais de escritório para atendimento das de
-  [ 73] AVALIAR       Campestre/MG                     R$ 10.518,75  Aquisição de doses de 1 mL de vacina múltipla canina, de no 
-  [ 73] AVALIAR       Volta Grande/MG                  R$ 40.756,86  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA R
-  [ 72] AVALIAR       Curitiba/PR                      R$ 76.781,32  A presente licitação tem por objeto a aquisição de materiais
