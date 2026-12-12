@@ -82,7 +82,10 @@ def classificar(texto_bruto, perfil):
         if hits:
             cats.append((c["forca"], c["nome"], hits, seg))
     if any(c[3] == "Pet" for c in cats):
-        caes_gatos = tem(t, [p for p in perfil["contexto_pet"] if not p.startswith(("veterinari", "uso veterinario"))])
+        genericos = {"animais", "animal", "fauna", "animais silvestres", "castracao", "castracoes", "esterilizacao",
+                     "hospital veterinario", "clinica veterinaria", "semovente", "semoventes"}
+        caes_gatos = tem(t, [p for p in perfil["contexto_pet"]
+                             if p not in genericos and not p.startswith(("veterinari", "uso veterinario"))])
         if tem(t, perfil.get("animais_de_producao", [])) and not caes_gatos:
             cats = [c for c in cats if c[3] != "Pet"]
             if not cats:

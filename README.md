@@ -12,6 +12,8 @@ Site que mostra, todo dia, as licitações **abertas** de prefeituras (e fundos,
    - **distância**: até 1000 km de Barretos por estrada (estimada);
    - **produto pet**: ração e petiscos, higiene (areia, tapete, shampoo), acessórios/contenção/canil (coleira, caixa de transporte, cambão, comedouro…), medicamentos e insumos veterinários (vacina, vermífugo, antipulgas, microchip).
    - Descarta serviço (castração, clínica, recolhimento), ração para gado/peixe/frango e falsos positivos como "garrafa PET" e "PET-Saúde".
+3b. **⭐ Suplementos para cães e gatos são a prioridade**: entram de qualquer estado e qualquer distância, ganham +15 na nota e vêm primeiro nas melhores (categoria com `principal` e `sem_limite_km` no `perfil.json`).
+3c. **Órgãos**: municipais, estaduais, distritais e federais (`esferas` no `perfil.json`; tire `"F"` para não ver federais).
 4. **Registro de preços é descartado**: só entram compras diretas (o radar olha o PNCP, o objeto e o texto do edital). Para voltar a aceitar, mude `excluir_registro_de_precos` para `false` no `perfil.json`.
 5. **Lê os itens e o edital** (`analise_edital.py`):
    - itens do PNCP: quanto do valor é pet, itens exclusivos ME/EPP, quantidades e preço estimado;

@@ -138,6 +138,17 @@ def controle_de(hit):
     return None
 
 
+def sem_limite(cats, perfil):
+    """Categorias marcadas como principais e sem limite de distância/estado (ex.: suplementos para cães e gatos)."""
+    livres = {c["nome"] for c in perfil["categorias"] if c.get("sem_limite_km")}
+    return any(c[1] in livres for c in cats)
+
+
+def principal(cats, perfil):
+    nomes = {c["nome"] for c in perfil["categorias"] if c.get("principal")}
+    return any(c[1] in nomes for c in cats)
+
+
 def texto_do_hit(h):
     for k in ("description", "descricao", "objeto", "objeto_compra", "title", "titulo"):
         v = h.get(k)
@@ -147,26 +158,32 @@ def texto_do_hit(h):
 
 
 def filtrar_hit(h, perfil, cidades):
-    """Descarta pelo próprio resultado do buscador (sem abrir a licitação): estado, esfera, distância e objeto."""
-    uf = (h.get("uf") or "").upper()
-    if uf and uf not in set(perfil["ufs"]):
-        return "fora dos estados"
-    esf = (h.get("esfera_id") or h.get("esferaId") or "").upper()
-    if esf == "F":
-        return "esfera fora (federal/sem órgão)"
-    mun = h.get("municipio_nome") or h.get("municipioNome") or h.get("municipio") or ""
-    if isinstance(mun, str) and mun and uf:
-        m = cidades.get(ae.norm(mun).replace("'", "").upper() + "-" + uf)
-        if m and float(m["km_linha_reta"]) * perfil["fator_estrada"] > perfil["raio_km"]:
-            return "fora do raio"
+    """Descarta pelo próprio resultado do buscador (sem abrir a licitação): objeto, registro de preços, estado e distância.
+    Suplementos para cães e gatos não têm limite de estado nem de distância."""
     tx = texto_do_hit(h)
+    livre = False
     if tx:
         cats, motivo = ae.classificar(tx, perfil)
         if motivo:
             return motivo
         o = ae.norm_palavras(tx)
-        if perfil.get("excluir_registro_de_precos") and ae.tem(o, ["registro de preco", "registro de precos"]):
+        if perfil.get("excluir_registro_de_precos") and (h.get("srp") is True or
+                                                         ae.tem(o, ["registro de preco", "registro de precos"])):
             return "registro de preços"
+        livre = sem_limite(cats, perfil)
+    esf = (h.get("esfera_id") or h.get("esferaId") or "").upper()
+    if esf and esf not in perfil["esferas"]:
+        return "esfera fora"
+    if livre:
+        return None
+    uf = (h.get("uf") or "").upper()
+    if uf and uf not in set(perfil["ufs"]):
+        return "fora dos estados"
+    mun = h.get("municipio_nome") or h.get("municipioNome") or h.get("municipio") or ""
+    if isinstance(mun, str) and mun and uf:
+        m = cidades.get(ae.norm(mun).replace("'", "").upper() + "-" + uf)
+        if m and float(m["km_linha_reta"]) * perfil["fator_estrada"] > perfil["raio_km"]:
+            return "fora do raio"
     return None
 
 
@@ -252,7 +269,11 @@ PLATAFORMAS = [("gov.br/compras", "Compras.gov.br"), ("cnetmobile", "Compras.gov
                ("compraspublicas", "Compras Públicas"), ("bec.sp", "BEC/SP"), ("bec.fazenda", "BEC/SP"),
                ("compras.mg", "Compras MG"), ("portaldecompras.mg", "Compras MG"), ("comprasparana", "Compras Paraná"),
                ("siga.rj", "SIGA/RJ"), ("comprasnet.go", "ComprasNet GO"), ("e-lic.sc", "e-LIC/SC"),
-               ("procergs", "Pregão RS"), ("licita", "Outra (Licita…)"), ("pncp.gov.br", "PNCP")]
+               ("procergs", "Pregão RS"), ("compras.sp.gov.br", "Compras SP/BEC"), ("caufesp", "Compras SP/BEC"),
+               ("compras.ms.gov.br", "Compras MS"), ("compras.es.gov.br", "Compras ES"), ("siga.es", "Compras ES"),
+               ("seplag.mt.gov.br", "Compras MT"), ("aquisicoes.mt", "Compras MT"), ("compras.df.gov.br", "Compras DF"),
+               ("compras.rj.gov.br", "SIGA/RJ"), ("portaldecompras.sc", "Compras SC"), ("compras.sc.gov.br", "Compras SC"),
+               ("comprasnet.go.gov.br", "ComprasNet GO"), ("compras.pr.gov.br", "Compras Paraná"), ("licita", "Outra (Licita…)"), ("pncp.gov.br", "PNCP")]
 
 
 def plataforma_de(link):
@@ -347,23 +368,23 @@ def prioridade(n):
 
 def analisar(reg, perfil, municipios):
     uo = reg.get("unidadeOrgao") or {}
-    m = municipios.get(str(uo.get("codigoIbge") or ""))
-    if not m or m["uf"] not in perfil["ufs"]:
-        return None, "fora do raio"
-    km = float(m["km_linha_reta"]) * perfil["fator_estrada"]
-    if km > perfil["raio_km"]:
-        return None, "fora do raio"
-    esfera = esfera_de(reg, perfil)
-    if esfera == "D":
-        esfera = "E"
-    if esfera not in perfil["esferas"]:
-        return None, "esfera fora (federal/sem órgão)"
-
     objeto = " ".join((reg.get("objetoCompra") or "").split())
     texto = f'{objeto} {reg.get("informacaoComplementar") or ""}'
     cats, motivo = ae.classificar(texto, perfil)
     if motivo:
         return None, motivo
+    livre = sem_limite(cats, perfil)  # suplementos: qualquer estado, qualquer distância
+    m = municipios.get(str(uo.get("codigoIbge") or ""))
+    if not m and livre:
+        m = {"municipio": uo.get("municipioNome") or "?", "uf": uo.get("ufSigla") or "?", "km_linha_reta": "0", "_sem_km": True}
+    if not m or (m["uf"] not in perfil["ufs"] and not livre):
+        return None, "fora do raio"
+    km = float(m["km_linha_reta"]) * perfil["fator_estrada"]
+    if km > perfil["raio_km"] and not livre:
+        return None, "fora do raio"
+    esfera = esfera_de(reg, perfil)
+    if esfera not in perfil["esferas"]:
+        return None, "esfera fora (sem órgão)"
     o = ae.norm_palavras(objeto)
     if ae.tem(o, perfil["excluir_se_for_servico"]) and not ae.tem(
             o, ["aquisicao", "aquisicoes", "fornecimento", "compra", "racao", "racoes"]):
@@ -383,6 +404,9 @@ def analisar(reg, perfil, municipios):
         dias = None
     me = 0 < valor <= perfil["limite_exclusivo_me"]
     nota, alertas = nota_de(forca, km, valor, me, reg.get("modalidadeId") == 8, dias, perfil)
+    eh_principal = principal(cats, perfil)
+    if eh_principal:
+        nota += 15
     if me:
         alertas.append("provável exclusiva ME/EPP (até R$ 80 mil)")
     cnpj = (reg.get("orgaoEntidade") or {}).get("cnpj", "")
@@ -395,7 +419,7 @@ def analisar(reg, perfil, municipios):
         "unidade": uo.get("nomeUnidade") or "",
         "modalidade": reg.get("modalidadeNome") or MODALIDADES.get(reg.get("modalidadeId"), ""),
         "numero": f'{reg.get("numeroCompra", "")}/{reg.get("anoCompra", "")}',
-        "objeto": objeto, "valor": valor, "srp": srp, "forca": forca,
+        "objeto": objeto, "valor": valor, "srp": srp, "forca": forca, "principal": eh_principal,
         "categorias": "; ".join(sorted({c[1] for c in cats})),
         "segmento": " + ".join(sorted({c[3] for c in cats}, key=lambda x: x != "Pet")),
         "palavras": sorted({p for c in cats for p in c[2]})[:8],
@@ -418,6 +442,8 @@ def renotar(a, perfil):
         dias = None
     nota, alertas = nota_de(a.get("forca", "A"), a["km_estrada"], valor, me,
                             "dispensa" in (a.get("modalidade") or "").lower(), dias, perfil)
+    if a.get("principal"):
+        nota += 15
     if r.get("exclusivos_me"):
         alertas.append("itens exclusivos ME/EPP")
     elif me:
@@ -503,10 +529,10 @@ def melhores(achados, n=8):
           and (a.get("encerramento_iso") or "") >= lim]
     ok.sort(key=lambda a: (-a["nota"] + (0 if a["analise"]["veredito"] == "COMPENSA" else 8),
                            a.get("encerramento_iso") or ""))
-    escolha = []
+    escolha = [a for a in ok if a.get("principal")]  # suplementos para cães e gatos: todos, em primeiro
     for seg in ("Pet", "Escritório"):
         escolha += [a for a in ok if seg in (a.get("segmento") or "Pet") and a not in escolha][:n]
-    escolha.sort(key=ok.index)
+    escolha.sort(key=lambda a: (not a.get("principal"), ok.index(a)))
     return escolha
 
 
@@ -548,7 +574,7 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
         for i, a in enumerate(top, 1):
             an = a["analise"]
             v = "✅ Compensa" if an["veredito"] == "COMPENSA" else "⚠️ Avaliar"
-            L.append(f"### {i}. {a['municipio']} · {a.get('segmento', '')} · nota {a['nota']} · {v}{' · 🆕' if a['novo'] else ''}")
+            L.append(f"### {i}. {'⭐ SUPLEMENTO · ' if a.get('principal') else ''}{a['municipio']} · {a.get('segmento', '')} · nota {a['nota']} · {v}{' · 🆕' if a['novo'] else ''}")
             L.append(f"**{a['objeto'][:220]}**")
             L.append(f"- {a['orgao']} ({a.get('esfera', '')}) · {a['modalidade']} {a['numero']} · plataforma: "
                      f"**{a.get('plataforma', '?')}**{' · registro de preços' if a.get('srp') else ''}")
@@ -579,7 +605,7 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
     campos_site = ("nota", "prioridade", "municipio", "km_estrada", "orgao", "unidade", "modalidade", "numero",
                    "objeto", "valor", "valor_pet", "srp", "categorias", "palavras", "encerramento_iso", "alertas",
                    "link_pncp", "link_sistema", "edital", "documentos", "controle_pncp", "analise", "itens", "novo",
-                   "esfera", "plataforma", "fonte", "segmento")
+                   "esfera", "plataforma", "fonte", "segmento", "principal")
     site = {"atualizado": hoje, "raio_km": perfil["raio_km"], "ufs": perfil["ufs"],
             "origem": perfil["origem"]["municipio"], "analisadas": total_bruto, "contagem": contagem,
             "melhores": top_ids, "plataformas": plataformas, "itens": [{k: a.get(k) for k in campos_site} for a in achados]}

@@ -97,6 +97,22 @@
   <h2>Onde as disputas acontecem</h2>
   <div class="tags" id="plats" style="margin-bottom:4px"></div>
 
+  <details style="margin:6px 0 14px"><summary><b>🏛️ Onde o governo do estado compra</b> (cadastro de fornecedor em cada um)</summary>
+    <p style="margin:8px 0">O radar já lê as compras estaduais publicadas no PNCP (obrigatório pela Lei 14.133). Para disputar, a empresa precisa do cadastro no portal de cada estado:</p>
+    <ul style="margin:0 0 8px 18px;line-height:1.7">
+      <li><b>SP</b>: Compras SP / BEC-SP · cadastro CAUFESP</li>
+      <li><b>MG</b>: Portal de Compras MG · cadastro CAGEF</li>
+      <li><b>PR</b>: Compras Paraná (GMS)</li>
+      <li><b>GO</b>: Compras Goiás (ComprasNet GO)</li>
+      <li><b>SC</b>: Portal de Compras SC (e-LIC)</li>
+      <li><b>RJ</b>: SIGA RJ</li>
+      <li><b>MS</b>: Compras MS · cadastro CCF/MS</li>
+      <li><b>ES, MT, DF</b>: portal de compras do governo estadual; muitos órgãos usam o Compras.gov.br (SICAF)</li>
+      <li><b>Federais</b> (universidades, Exército, PF, PRF, hospitais veterinários): Compras.gov.br · cadastro SICAF</li>
+    </ul>
+    <p style="margin:0">Compradores estaduais de produtos pet: Polícia Militar e Bombeiros (canis), secretarias de saúde (zoonoses, vacina antirrábica), meio ambiente e zoológicos, universidades estaduais (hospital veterinário), sistema prisional.</p>
+  </details>
+
   <h2>Todas as licitações abertas (pet e escritório)</h2>
   <div class="filtros">
     <label>Buscar<input type="search" id="q" placeholder="cidade, órgão, ração, caneta, papel…"></label>
@@ -111,7 +127,7 @@
       <select id="cat"><option value="">todos</option><optgroup label="Pet"><option>Ração e petiscos</option><option>Higiene e limpeza pet</option><option>Acessórios, contenção e canil</option><option>Medicamentos e insumos veterinários</option></optgroup><optgroup label="Escritório"><option>Material de escritório / expediente</option><option>Material escolar</option><option>Toner, cartuchos e suprimentos de impressão</option></optgroup></select>
     </label>
     <label>Estado<select id="uf"><option value="">todos</option></select></label>
-    <label>Órgão<select id="esf"><option value="">municipal + estadual</option><option>Municipal</option><option>Estadual</option></select></label>
+    <label>Órgão<select id="esf"><option value="">todos</option><option>Municipal</option><option>Estadual</option><option>Federal</option></select></label>
     <label>Plataforma<select id="plat"><option value="">todas</option></select></label>
     <label><span>Até <span id="kmv"></span> km</span><input type="range" id="km" min="0" max="1000" step="50" value="1000"></label>
     <label>Valor máximo
@@ -142,7 +158,8 @@
       <li>sessão presencial longe e valor pequeno para entregar longe (frete).</li>
     </ul>
     <p>❌ <b>Não compensa</b>: algo impede (ex.: nenhum item é nosso, registro do estabelecimento no MAPA para medicamento). ⚠️ <b>Avaliar</b>: dá para entrar, mas há custo ou risco a pesar. 📄 <b>Ler edital</b>: o arquivo não pôde ser lido. ✅ <b>Compensa</b>: nada encontrado contra.</p>
-    <p><b>Nota (0 a 100)</b>: produto (40 ração/higiene/acessório pet, papelaria/expediente/escolar · 25 medicamento veterinário, toner/cartucho) + distância (20 até 150 km · 13 até 400 · 7 até 700 · 3 até 1000) + valor da parte nossa (15 entre R$ 3 mil e R$ 300 mil · 8 até R$ 1 mi) + 10 se exclusiva ME/EPP + 5 se dispensa + 5 se há pelo menos 3 dias para preparar; −10 se a maior parte dos itens é de outros produtos.</p>
+    <p><b>⭐ Suplementos para cães e gatos</b> são a prioridade: entram de qualquer estado e qualquer distância, ganham +15 na nota e aparecem primeiro nas melhores.</p>
+    <p><b>Nota (0 a 100+)</b>: produto (40 pet: suplemento, ração, higiene, acessório, medicamento e insumo veterinário; papelaria/expediente/escolar · 25 toner/cartucho) + distância (20 até 150 km · 13 até 400 · 7 até 700 · 3 até 1000) + valor da parte nossa (15 entre R$ 3 mil e R$ 300 mil · 8 até R$ 1 mi) + 10 se exclusiva ME/EPP + 5 se dispensa + 5 se há pelo menos 3 dias para preparar; −10 se a maior parte dos itens é de outros produtos.</p>
     <p><b>Registro de preços</b> é descartado: aqui só entram compras diretas. A cidade é a do órgão: confira no edital o local de entrega.</p>
   </details>
 </main>
@@ -244,6 +261,8 @@ function render(){
   el.innerHTML = it.map(a => {
     const urg = dias(a.encerramento_iso) < 3;
     const tags = [];
+    if (a.principal) tags.push('<span class="tag top">⭐ SUPLEMENTO (prioridade)</span>');
+    if (a.esfera === 'Federal') tags.push('<span class="tag me">Federal</span>');
     if (top.has(a.controle_pncp)) tags.push('<span class="tag top">★ TOP DO DIA</span>');
     if (a.novo) tags.push('<span class="tag novo">NOVA</span>');
     if (a.fonte === 'BLL') tags.push('<span class="tag" style="background:#e8eefc;color:#2a4fa8;font-weight:700">BLL</span>');
@@ -295,7 +314,9 @@ fetch('dados/radar.json', {cache:'no-store'}).then(r => { if (!r.ok) throw 0; re
     [d.analisadas.toLocaleString('pt-BR'), 'licitações abertas lidas'],
     [abertos.filter(a=>(a.segmento||'Pet').includes('Pet')).length, '🐾 pet'],
     [abertos.filter(a=>(a.segmento||'').includes('Escritório')).length, '✏️ escritório'],
+    [abertos.filter(a=>a.principal).length, '⭐ suplementos'],
     [abertos.filter(a=>a.esfera==='Estadual').length, 'estaduais'],
+    [abertos.filter(a=>a.esfera==='Federal').length, 'federais'],
     [abertos.filter(a=>veredito(a)==='COMPENSA').length, '✅ compensam'],
     [abertos.filter(a=>veredito(a)==='AVALIAR').length, '⚠️ para avaliar'],
     [abertos.filter(a=>ehME(a)).length, 'ME/EPP'],
