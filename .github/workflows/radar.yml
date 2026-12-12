@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # botão "Run workflow": busca completa na hora
   push:                       # mudou o robô ou o perfil: refaz a análise (ou a 1ª busca, se ainda não há dados)
     branches: [main]
-    paths: ["radar_pet.py", "analise_edital.py", "perfil.json"]
+    paths: ["radar_pet.py", "analise_edital.py", "perfil.json", "bll/varredura.json"]
 
 permissions:
   contents: write
@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,10 +31,16 @@ jobs:
         run: pip install pypdf
       - name: Busca completa + análise
         if: github.event_name != 'push' || hashFiles('docs/dados/radar.json') == ''
-        run: python radar_pet.py --saida docs/dados 2>&1 | tee docs/dados/log.txt
-      - name: Reanálise (mudou o robô ou o perfil)
+        run: python radar_pet.py --saida docs/dados --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+      - name: Reanálise (mudou o robô/perfil) ou varredura do BLL (só os novos)
         if: github.event_name == 'push' && hashFiles('docs/dados/radar.json') != ''
-        run: python radar_pet.py --saida docs/dados --reanalisar 2>&1 | tee docs/dados/log.txt
+        run: |
+          MUDOU=$(git diff --name-only HEAD~1 HEAD)
+          if echo "$MUDOU" | grep -qE "radar_pet.py|analise_edital.py|perfil.json"; then
+            python radar_pet.py --saida docs/dados --reanalisar --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+          else
+            python radar_pet.py --saida docs/dados --reanalisar --so-novos --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+          fi
       - name: Publicar no site
         if: always()
         run: |

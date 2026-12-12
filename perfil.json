@@ -7,21 +7,57 @@
     "lat": -20.5531,
     "lon": -48.5698
   },
-  "raio_km": 500,
-  "_raio": "Distância por estrada estimada = linha reta x fator_estrada. Produto vai por frete, então o raio é maior que o de obra. 500 km pega ~930 municípios.",
+  "raio_km": 1000,
+  "_raio": "Distância por estrada estimada = linha reta x fator_estrada. 1000 km pega ~2.400 municípios em SP, MG, PR, GO, SC, RJ, MS, ES, MT e DF.",
   "fator_estrada": 1.25,
   "ufs": [
     "SP",
     "MG",
+    "PR",
     "GO",
+    "SC",
+    "RJ",
     "MS",
-    "PR"
+    "ES",
+    "MT",
+    "DF"
   ],
-  "_ufs": "Estados consultados no PNCP. Cada estado a mais deixa a busca mais demorada. O arquivo municipios.csv já tem todos os municípios desses 5 estados.",
+  "_ufs": "Estados consultados. O municipios.csv tem o Brasil inteiro; o raio decide o que fica.",
   "esferas": [
-    "M"
+    "M",
+    "E"
   ],
-  "_esferas": "M = municipal (prefeituras, fundos, câmaras, autarquias e consórcios municipais). Para incluir estado e União, acrescente E e F.",
+  "_esferas": "M = municipal (prefeituras, fundos, câmaras, autarquias, consórcios); E = estadual (secretarias, polícia, universidades estaduais). Para incluir a União, acrescente F.",
+  "busca": "palavras",
+  "_busca": "'palavras': pergunta ao buscador do PNCP só pelas palavras abaixo (rápido, cobre os 10 estados). 'varredura': lê todas as licitações abertas dos estados, uma por uma (lento: horas com 10 estados). Se o buscador falhar, o robô cai sozinho na varredura.",
+  "palavras_busca": [
+    "racao",
+    "racoes",
+    "pet",
+    "caes",
+    "gatos",
+    "felinos",
+    "caninos",
+    "coleira",
+    "coleiras",
+    "canil",
+    "zoonoses",
+    "veterinario",
+    "veterinarios",
+    "veterinaria",
+    "animais",
+    "bem estar animal",
+    "protecao animal",
+    "areia higienica",
+    "tapete higienico",
+    "antipulgas",
+    "vermifugo",
+    "vacina antirrabica",
+    "microchip",
+    "caixa de transporte",
+    "focinheira",
+    "petiscos"
+  ],
   "palavras_orgao_municipal": [
     "municipio",
     "prefeitura",
@@ -45,8 +81,8 @@
   "limite_exclusivo_me": 80000,
   "_limite_exclusivo_me": "LC 123, art. 48: itens de até R$ 80 mil são exclusivos para ME/EPP (concorrência menor).",
   "km_entrega_ideal": 150,
-  "frete_minimo_para_longe": 20000,
-  "_frete": "Entrega a mais de 300 km com valor abaixo de frete_minimo_para_longe gera alerta de margem.",
+  "frete_minimo_para_longe": 30000,
+  "_frete": "Entrega a mais de 500 km com valor abaixo de frete_minimo_para_longe gera alerta de margem.",
   "empresa_possui": {
     "me_epp": true,
     "capital_social": 50000,
@@ -421,5 +457,14 @@
     "semen",
     "patrulha agricola"
   ],
-  "_animais_de_producao": "Se o objeto fala só de gado, peixe, frango etc. (sem cães/gatos), é descartado como 'animais de produção'."
+  "_animais_de_producao": "Se o objeto fala só de gado, peixe, frango etc. (sem cães/gatos), é descartado como 'animais de produção'.",
+  "palavras_orgao_estadual": [
+    "estado de",
+    "secretaria de estado",
+    "governo do estado",
+    "policia militar",
+    "policia civil",
+    "universidade estadual",
+    "corpo de bombeiros"
+  ]
 }

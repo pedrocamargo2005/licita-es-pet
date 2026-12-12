@@ -299,7 +299,7 @@ def analisar_texto(t, item, perfil):
         n, u = int(m.group(4)), m.group(5)
         dias_ = n / 24 if u == "horas" else n
         txt = f"Prazo de entrega: {n} {u} após o pedido"
-        if dias_ <= 5 and km > 300:
+        if dias_ <= 5 and km > 400:
             add("alerta", txt + f" — curto para {km} km (precisa de estoque ou transportadora rápida).",
                 trecho(t, m.start(), m.end()))
         else:
@@ -308,9 +308,9 @@ def analisar_texto(t, item, perfil):
                   r"(parcelad|fracionad)|entregas? conforme (a )?(necessidade|demanda)|"
                   r"parcelad[ao]s? conforme (a )?(necessidade|demanda)", t)
     if m:
-        add("info" if km <= 300 else "alerta",
+        add("info" if km <= 500 else "alerta",
             "Entrega parcelada conforme a demanda" + (f": várias viagens de {km} km ao longo do contrato."
-                                                      if km > 300 else "."),
+                                                      if km > 500 else "."),
             trecho(t, m.start(), m.end()))
 
     # --- atestado de capacidade técnica
@@ -430,7 +430,7 @@ def pontos_gerais(item, perfil):
     if "presencial" in (item.get("modalidade") or "").lower() and km > 100:
         pts.append({"nivel": "alerta", "texto": f"Sessão PRESENCIAL a {km} km: precisa ir até lá no dia da disputa.",
                     "trecho": ""})
-    if valor and km > 300 and valor < perfil.get("frete_minimo_para_longe", 20000):
+    if valor and km > 500 and valor < perfil.get("frete_minimo_para_longe", 30000):
         pts.append({"nivel": "alerta", "texto": f"Valor pequeno ({reais(valor)}) para entregar a {km} km: "
                                                 "o frete come a margem.", "trecho": ""})
     if valor > perfil.get("valor_grande", 1e12):

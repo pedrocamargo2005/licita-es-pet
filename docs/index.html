@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar de licitações Pet · compras municipais</title>
+<title>Radar de licitações Pet · compras públicas</title>
 <meta name="robots" content="noindex">
 <style>
   :root{
@@ -85,7 +85,7 @@
 </head>
 <body>
 <header>
-  <h1>🐾 Radar de licitações Pet · compras municipais</h1>
+  <h1>🐾 Radar de licitações Pet · prefeituras e estados</h1>
   <p id="sub">Carregando…</p>
 </header>
 <main>
@@ -93,6 +93,9 @@
 
   <h2>🏆 Melhores para participar hoje</h2>
   <div class="top" id="top"></div>
+
+  <h2>Onde as disputas acontecem</h2>
+  <div class="tags" id="plats" style="margin-bottom:4px"></div>
 
   <h2>Todas as licitações pet abertas</h2>
   <div class="filtros">
@@ -107,7 +110,9 @@
       <select id="cat"><option value="">todos</option><option>Ração e petiscos</option><option>Higiene e limpeza pet</option><option>Acessórios, contenção e canil</option><option>Medicamentos e insumos veterinários</option></select>
     </label>
     <label>Estado<select id="uf"><option value="">todos</option></select></label>
-    <label><span>Até <span id="kmv"></span> km</span><input type="range" id="km" min="0" max="500" step="25" value="500"></label>
+    <label>Órgão<select id="esf"><option value="">municipal + estadual</option><option>Municipal</option><option>Estadual</option></select></label>
+    <label>Plataforma<select id="plat"><option value="">todas</option></select></label>
+    <label><span>Até <span id="kmv"></span> km</span><input type="range" id="km" min="0" max="1000" step="50" value="1000"></label>
     <label>Valor máximo
       <select id="vmax">
         <option value="">qualquer</option><option value="80000">até R$ 80 mil (cota ME)</option>
@@ -125,7 +130,7 @@
 
   <details class="info">
     <summary>Como funciona a busca, a análise e a nota</summary>
-    <p><b>Busca</b>: todo dia às 6h o robô consulta o <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a> (onde as prefeituras publicam as licitações da Lei 14.133): pregões e dispensas com proposta aberta. Ficam só os órgãos <b>municipais</b> (prefeituras, fundos, autarquias, consórcios) dentro do raio, e só compras de <b>produto pet</b>: ração e petiscos, higiene, acessórios/contenção/canil e medicamentos/insumos veterinários. Serviço (castração, clínica, recolhimento) e ração para gado, peixe ou frango são descartados.</p>
+    <p><b>Busca</b>: todo dia às 6h o robô consulta o <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a> (onde as prefeituras publicam as licitações da Lei 14.133): pregões e dispensas com proposta aberta. Ficam os órgãos <b>municipais</b> (prefeituras, fundos, autarquias, consórcios) e <b>estaduais</b> (secretarias, polícias, universidades) a até 1000 km, e só compras de <b>produto pet</b>: ração e petiscos, higiene, acessórios/contenção/canil e medicamentos/insumos veterinários. Serviço (castração, clínica, recolhimento) e ração para gado, peixe ou frango são descartados.</p>
     <p><b>Compensa?</b> Para cada licitação o robô baixa a lista de itens do PNCP (quanto do valor é pet, itens exclusivos ME/EPP) e lê o edital/termo de referência, conferindo:</p>
     <ul>
       <li>exclusiva ME/EPP ou cota reservada;</li>
@@ -136,7 +141,7 @@
       <li>sessão presencial longe e valor pequeno para entregar longe (frete).</li>
     </ul>
     <p>❌ <b>Não compensa</b>: algo impede (ex.: nenhum item é pet, registro do estabelecimento no MAPA para medicamento). ⚠️ <b>Avaliar</b>: dá para entrar, mas há custo ou risco a pesar. 📄 <b>Ler edital</b>: o arquivo não pôde ser lido. ✅ <b>Compensa</b>: nada encontrado contra.</p>
-    <p><b>Nota (0 a 100)</b>: produto (40 ração/higiene/acessório · 25 medicamento veterinário) + distância (20 até 150 km · 13 até 300 · 6 até 500) + valor da parte pet (15 entre R$ 3 mil e R$ 300 mil · 8 até R$ 1 mi) + 10 se exclusiva ME/EPP + 5 se dispensa + 5 se há pelo menos 3 dias para preparar; −10 se a maior parte dos itens não é pet.</p>
+    <p><b>Nota (0 a 100)</b>: produto (40 ração/higiene/acessório · 25 medicamento veterinário) + distância (20 até 150 km · 13 até 400 · 7 até 700 · 3 até 1000) + valor da parte pet (15 entre R$ 3 mil e R$ 300 mil · 8 até R$ 1 mi) + 10 se exclusiva ME/EPP + 5 se dispensa + 5 se há pelo menos 3 dias para preparar; −10 se a maior parte dos itens não é pet.</p>
     <p><b>Registro de preços</b> não é descartado: em compra de produto é o normal (a prefeitura compra aos poucos durante 12 meses). A cidade é a do órgão: confira no edital o local de entrega.</p>
   </details>
 </main>
@@ -176,7 +181,7 @@ function blocoAnalise(a){
     </details>`;
 }
 function ir(id){
-  ['q','cat','uf'].forEach(k => document.getElementById(k).value = '');
+  ['q','cat','uf','esf','plat'].forEach(k => document.getElementById(k).value = '');
   document.getElementById('ver').value = ''; document.getElementById('prazo').checked = false; document.getElementById('me').checked = false;
   document.getElementById('km').value = document.getElementById('km').max; document.getElementById('vmax').value = '';
   render();
@@ -203,6 +208,8 @@ function render(){
   const ver = document.getElementById('ver').value;
   const cat = document.getElementById('cat').value;
   const uf = document.getElementById('uf').value;
+  const esf = document.getElementById('esf').value;
+  const plat = document.getElementById('plat').value;
   const km = +document.getElementById('km').value;
   const vmax = +document.getElementById('vmax').value || Infinity;
   const ord = document.getElementById('ord').value;
@@ -216,6 +223,8 @@ function render(){
     .filter(a => !ver || (ver === 'ok' ? veredito(a) !== 'NÃO COMPENSA' : veredito(a) === ver))
     .filter(a => !cat || (a.categorias||'').includes(cat))
     .filter(a => !uf || a.municipio.endsWith('/' + uf))
+    .filter(a => !esf || a.esfera === esf)
+    .filter(a => !plat || a.plataforma === plat)
     .filter(a => a.km_estrada <= km)
     .filter(a => (a.valor_pet || a.valor || 0) <= vmax)
     .filter(a => !me || ehME(a))
@@ -232,9 +241,12 @@ function render(){
   el.innerHTML = it.map(a => {
     const urg = dias(a.encerramento_iso) < 3;
     const tags = [];
-    if (top.has(a.controle_pncp)) tags.push('<span class="tag top">🏆 TOP DO DIA</span>');
+    if (top.has(a.controle_pncp)) tags.push('<span class="tag top">★ TOP DO DIA</span>');
     if (a.novo) tags.push('<span class="tag novo">NOVA</span>');
+    if (a.fonte === 'BLL') tags.push('<span class="tag" style="background:#e8eefc;color:#2a4fa8;font-weight:700">BLL</span>');
     if (ehME(a)) tags.push('<span class="tag me">ME/EPP</span>');
+    if (a.esfera === 'Estadual') tags.push('<span class="tag me">Estadual</span>');
+    if (a.plataforma) tags.push(`<span class="tag">📍 ${esc(a.plataforma)}</span>`);
     if (a.srp) tags.push('<span class="tag">Registro de preços</span>');
     tags.push(`<span class="tag">${esc(a.modalidade)} ${esc(a.numero)}</span>`);
     (a.categorias||'').split('; ').filter(Boolean).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
@@ -268,19 +280,23 @@ fetch('dados/radar.json', {cache:'no-store'}).then(r => { if (!r.ok) throw 0; re
   D = d;
   const abertos = d.itens.filter(a => dias(a.encerramento_iso) > 0);
   document.getElementById('sub').textContent =
-    `Atualizado em ${d.atualizado} · compras municipais de produtos pet com proposta aberta em ${d.ufs.join(', ')} a até ${d.raio_km} km de ${d.origem} · fonte: PNCP`;
+    `Atualizado em ${d.atualizado} · compras de produtos pet de prefeituras e estados com proposta aberta em ${d.ufs.join(', ')} a até ${d.raio_km} km de ${d.origem} · fontes: PNCP + BLL`;
   const ufSel = document.getElementById('uf');
   d.ufs.forEach(u => ufSel.insertAdjacentHTML('beforeend', `<option>${esc(u)}</option>`));
   const km = document.getElementById('km'); km.max = d.raio_km; km.value = d.raio_km;
+  const pl = document.getElementById('plat');
+  Object.keys(d.plataformas||{}).forEach(p => pl.insertAdjacentHTML('beforeend', `<option>${esc(p)}</option>`));
+  document.getElementById('plats').innerHTML = Object.entries(d.plataformas||{}).map(([p,n]) => `<span class="tag">${esc(p)}: <b>${n}</b></span>`).join('') || '—';
   document.getElementById('stats').innerHTML = [
     [d.analisadas.toLocaleString('pt-BR'), 'licitações abertas lidas'],
-    [abertos.length, 'de produtos pet (municipais)'],
+    [abertos.length, 'de produtos pet'],
+    [abertos.filter(a=>a.esfera==='Estadual').length, 'estaduais'],
     [abertos.filter(a=>veredito(a)==='COMPENSA').length, '✅ compensam'],
     [abertos.filter(a=>veredito(a)==='AVALIAR').length, '⚠️ para avaliar'],
     [abertos.filter(a=>ehME(a)).length, 'ME/EPP'],
     [abertos.filter(a=>a.novo).length, 'novas desde a última busca'],
   ].map(([n,t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
-  ['q','ver','cat','uf','km','vmax','ord','me','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  ['q','ver','cat','uf','esf','plat','km','vmax','ord','me','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
   renderTop();
   render();
 }).catch(() => {

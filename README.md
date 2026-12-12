@@ -1,15 +1,15 @@
-# 🐾 Radar de licitações Pet · compras municipais
+# 🐾 Radar de licitações Pet · prefeituras e estados
 
-Site que mostra, todo dia, as licitações **abertas** de prefeituras (e fundos, autarquias e consórcios municipais) para **compra de produtos pet**, e aponta **as melhores para participar**. Cada licitação tem botão para **baixar o edital** e para **ir direto à plataforma** da disputa (BLL, Licitanet, Compras.gov, Portal de Compras Públicas etc.).
+Site que mostra, todo dia, as licitações **abertas** de prefeituras (e fundos, autarquias e consórcios) e de **órgãos estaduais** para **compra de produtos pet**, a até **1000 km de Barretos**,, e aponta **as melhores para participar**. Cada licitação tem botão para **baixar o edital** e para **ir direto à plataforma** da disputa (BLL, Licitanet, Compras.gov, Portal de Compras Públicas etc.).
 
 **Site:** https://pedrocamargo2005.github.io/licita-es-pet/
 
 ## Como funciona
 1. Todo dia às 6h07 (Brasília) o GitHub roda o `radar_pet.py` sozinho (aba **Actions**).
-2. O robô consulta o **PNCP**: pregões e dispensas com proposta aberta em SP, MG, GO, MS e PR.
+2. O robô pergunta ao **buscador do PNCP** pelas palavras pet (ração, cães, gatos, coleira, canil, zoonoses, veterinário…) nas licitações recebendo proposta em SP, MG, PR, GO, SC, RJ, MS, ES, MT e DF. Todas as plataformas (Compras.gov, BLL, Licitanet, Portal de Compras Públicas, BNC…) publicam no PNCP, então uma busca cobre todas. Se o buscador falhar, o robô cai sozinho na varredura completa (lenta).
 3. Filtra por:
-   - **órgão municipal** (campo esfera do PNCP);
-   - **distância**: até 500 km de Barretos por estrada (estimada) — produto vai por frete, o raio é maior que o de obra;
+   - **órgão municipal ou estadual** (campo esfera do PNCP; federal fica fora — mude `esferas` no perfil);
+   - **distância**: até 1000 km de Barretos por estrada (estimada);
    - **produto pet**: ração e petiscos, higiene (areia, tapete, shampoo), acessórios/contenção/canil (coleira, caixa de transporte, cambão, comedouro…), medicamentos e insumos veterinários (vacina, vermífugo, antipulgas, microchip).
    - Descarta serviço (castração, clínica, recolhimento), ração para gado/peixe/frango e falsos positivos como "garrafa PET" e "PET-Saúde".
 4. **Registro de preços NÃO é descartado** (em compra de produto é o normal); aparece com selo.
@@ -19,14 +19,21 @@ Site que mostra, todo dia, as licitações **abertas** de prefeituras (e fundos,
    Resultado: ✅ **Compensa**, ⚠️ **Avaliar**, 📄 **Ler edital** ou ❌ **Não compensa**, com o trecho do edital que justifica cada ponto.
 6. Dá uma nota de 0 a 100 e escolhe as **10 melhores do dia** (compensa/avaliar, com pelo menos 2 dias de prazo).
 
+## Plataformas
+Cada licitação mostra a **plataforma da disputa** (pelo link do PNCP), e o site conta quantas licitações pet abertas há em cada uma ("Onde as disputas acontecem"). Assim você vê na prática onde vale manter cadastro.
+
+## BLL Compras (varredura sob demanda)
+A busca do BLL tem reCAPTCHA. Com o BLL aberto no navegador, peça a varredura: o Claude grava `bll/varredura.json`, o GitHub analisa só os novos e publica com o selo **BLL** (passo a passo em `bll/COMO_VARRER.md`).
+
 ## Aviso das melhores
 Toda manhã o robô abre uma **issue** no repositório ("🐾 Melhores licitações pet · dd/mm/aaaa") com as 10 melhores e fecha a do dia anterior. O GitHub manda essa issue por **e-mail** (e notificação no app do GitHub) para quem acompanha o repositório. A lista também fica no topo do site e em `docs/dados/melhores.md`.
 
 ## Rodar na hora
-Aba **Actions** → **Radar Pet** → **Run workflow**. A busca completa leva de 20 a 60 minutos (o PNCP é lento e limita pedidos). Ao alterar `perfil.json` ou o robô, o GitHub refaz sozinho a análise.
+Aba **Actions** → **Radar Pet** → **Run workflow**. Com o buscador, a rodada leva alguns minutos; a varredura completa (reserva) pode levar horas. Ao alterar `perfil.json` ou o robô, o GitHub refaz sozinho a análise.
 
 ## Ajustar (`perfil.json`)
-- `raio_km`, `ufs`, `origem`: até onde e de onde.
+- `raio_km`, `ufs`, `origem`, `esferas`: até onde, de onde, municipal/estadual.
+- `busca` e `palavras_busca`: modo de busca e palavras perguntadas ao PNCP.
 - `empresa_possui`: o que a empresa já tem (atestado de capacidade técnica, licença sanitária, registro no MAPA, responsável técnico, capital social). **Atualize** quando conseguir algo: a análise passa a considerar.
 - `indices`: índices do balanço.
 - `valor_min`, `valor_ideal_max`, `valor_grande`: faixa de valor boa.
