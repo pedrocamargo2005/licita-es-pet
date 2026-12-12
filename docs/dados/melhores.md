@@ -1,6 +1,6 @@
-Busca de **12/12/2026 14:00** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
+Busca de **12/12/2026 14:01** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
 
-107 licitações abertas lidas → **67 de produtos nossos** (20 novas).
+107 licitações abertas lidas → **72 de produtos nossos** (25 novas).
 
 ## 🏆 As 16 melhores para participar
 
@@ -132,6 +132,6 @@ Busca de **12/12/2026 14:00** · PNCP · compras **municipais e estaduais** de p
 
 ## Onde as disputas acontecem
 
-não informada: 14 · Compras.gov.br: 14 · BLL Compras: 6 · Compras MG: 6 · AMM Licita: 5 · Licitanet: 5 · BNC: 5 · Portal de Compras Públicas: 4 · Outra (Licita…): 3 · compras.empro.com.br: 1 · 187.17.201.73:8078: 1 · SIGA/RJ: 1 · comprasfundacc.com.br: 1 · e-compras.curitiba.pr.gov.br: 1
+não informada: 14 · Compras.gov.br: 14 · BLL Compras: 11 · Compras MG: 6 · AMM Licita: 5 · Licitanet: 5 · BNC: 5 · Portal de Compras Públicas: 4 · Outra (Licita…): 3 · compras.empro.com.br: 1 · 187.17.201.73:8078: 1 · comprasfundacc.com.br: 1 · SIGA/RJ: 1 · e-compras.curitiba.pr.gov.br: 1
 
 _Triagem automática: confira sempre o edital antes de participar._
