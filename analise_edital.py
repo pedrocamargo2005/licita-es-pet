@@ -264,6 +264,21 @@ def resumir_itens(itens, perfil):
 
 
 # ----------------------------------------------------------------- análise do texto
+def eh_registro_de_precos(t):
+    """O edital é mesmo de registro de preços? Citar a expressão num trecho padrão não basta
+    ("contrato ou ata de registro de preços", tabela de taxas do BLL etc.)."""
+    if re.search(r"sem (a )?adocao do (sistema de )?registro de precos|"
+                 r"registro de precos( ?[-–] ?srp)? ?[?:] ?(\( ?\) ?sim ?\( ?x ?\) ?nao|nao\b)", t):
+        return False
+    if "registro de precos" in t[:4000]:  # capa e objeto
+        return True
+    if re.search(r"minuta d[ae] ata de registro de precos", t):
+        return True
+    firmes = re.findall(r"(?<!contrato ou )(?<!contrato ou da )(?<!contrato ou a )"
+                        r"ata de registro de precos(?! ?/ ?contrato)", t)
+    return len(firmes) >= 4
+
+
 def analisar_texto(t, item, perfil):
     pontos = []
 
@@ -420,8 +435,7 @@ def analisar_texto(t, item, perfil):
             break
 
     # --- registro de preços (informativo)
-    srp = len(re.findall(r"ata de registro de precos", t)) >= 3 or bool(
-        re.search(r"(?<!nao )sistema de registro de precos", t))
+    srp = eh_registro_de_precos(t)
     if srp:
         add("info", "Registro de preços: a prefeitura compra aos poucos durante a validade da ata (12 meses), "
                     "sem obrigação de comprar tudo.")
