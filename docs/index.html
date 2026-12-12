@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de licitações Pet · compras municipais</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --bg:#f5f4ef; --card:#fff; --ink:#1d1f22; --muted:#6b6f76; --line:#e4e2dc;
+    --brand:#2c5d4a; --brand2:#e07a2f; --alta:#1d7a4f; --media:#b7791f; --baixa:#8a8f98; --risk:#b42318;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--brand);color:#fff;padding:22px 20px 18px}
+  header h1{margin:0;font-size:22px;letter-spacing:.2px}
+  header p{margin:6px 0 0;opacity:.85;font-size:13.5px}
+  main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
+  h2{font-size:17px;margin:22px 0 10px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:6px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .stat b{display:block;font-size:24px}
+  .stat span{color:var(--muted);font-size:12.5px}
+  .top{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+  .tcard{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brand2);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;cursor:pointer}
+  .tcard:hover{border-color:var(--brand2)}
+  .tcard .pos{font-size:12px;color:var(--brand2);font-weight:700;letter-spacing:.3px}
+  .tcard .o{font-weight:600;font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .tcard .m{font-size:12.5px;color:var(--muted)}
+  .tcard .row{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+  .filtros{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
+  .filtros label{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:4px}
+  .filtros input[type=search]{min-width:220px}
+  input,select{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink)}
+  .chk{flex-direction:row!important;align-items:center;gap:6px!important;padding-bottom:8px}
+  .lista{display:flex;flex-direction:column;gap:10px}
+  .item{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--baixa);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:start;scroll-margin-top:12px}
+  .item.ALTA{border-left-color:var(--alta)} .item.MÉDIA{border-left-color:var(--media)}
+  .item.flash{box-shadow:0 0 0 3px var(--brand2)}
+  .nota{font-size:24px;font-weight:700;text-align:center;line-height:1}
+  .nota small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);margin-top:4px;letter-spacing:.4px}
+  .obj{font-weight:600;margin:2px 0 4px}
+  .meta{color:var(--muted);font-size:13px}
+  .tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
+  .tag{font-size:11.5px;padding:2px 7px;border-radius:20px;background:#eef1f3;color:#33414a;flex:0 0 auto;white-space:nowrap}
+  .tag.risk{background:#fdecea;color:var(--risk)} .tag.novo{background:#e6f4ec;color:var(--alta);font-weight:700}
+  .tag.me{background:#fff1e6;color:#a4521a;font-weight:600} .tag.top{background:var(--brand2);color:#fff;font-weight:700}
+  .dir{text-align:right;min-width:160px}
+  .valor{font-weight:700;font-size:16px}
+  .vpet{font-size:12px;color:var(--brand)}
+  .enc{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+  .enc.urg{color:var(--risk);font-weight:600}
+  a.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:6px 12px;border-radius:7px;font-size:13px}
+  .acoes{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+  a.btn.sec{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+  a.btn.ter{background:none;color:var(--muted);padding:2px 0;font-size:12px;text-decoration:underline}
+  details.docs{border:0;padding:0;margin:8px 0 0;background:none;font-size:12px;text-align:right}
+  details.docs summary{font-weight:500;color:var(--muted)}
+  details.docs a{display:block;color:var(--brand);margin-top:3px;max-width:260px;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ver{font-size:12px;font-weight:700;padding:2px 9px;border-radius:20px}
+  .ver.v-ok{background:#e6f4ec;color:#1d7a4f} .ver.v-av{background:#fff4e0;color:#9a5b00}
+  .ver.v-ler{background:#eef1f3;color:#33414a} .ver.v-no{background:#fdecea;color:#b42318}
+  .item.v-no{opacity:.72}
+  .resumo{margin-top:8px;font-size:13px;color:#4a4f56}
+  details.analise{border:0;background:#f8f8f6;border-radius:8px;padding:6px 10px;margin:8px 0 0;font-size:13px}
+  details.analise summary{font-weight:600;color:var(--brand)}
+  details.analise ul{list-style:none;padding:0;margin:8px 0}
+  details.analise li{display:grid;grid-template-columns:22px 1fr;gap:4px;margin:0 0 8px}
+  details.analise q{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);font-style:italic;quotes:"“" "”"}
+  table.itens{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0}
+  table.itens th,table.itens td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.itens td.n{text-align:right;white-space:nowrap}
+  .lidos{font-size:11.5px;color:var(--muted);margin-top:4px}
+  .vazio{padding:30px;text-align:center;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:10px}
+  details.info{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-top:20px;font-size:13.5px}
+  summary{cursor:pointer;font-weight:600}
+  @media (max-width:640px){
+    .item{grid-template-columns:48px 1fr}
+    .dir{grid-column:1 / -1;text-align:left;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .enc{margin:0}
+    .acoes{flex-direction:row;flex-wrap:wrap;align-items:center}
+    details.docs{text-align:left} details.docs a{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🐾 Radar de licitações Pet · compras municipais</h1>
+  <p id="sub">Carregando…</p>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+
+  <h2>🏆 Melhores para participar hoje</h2>
+  <div class="top" id="top"></div>
+
+  <h2>Todas as licitações pet abertas</h2>
+  <div class="filtros">
+    <label>Buscar<input type="search" id="q" placeholder="cidade, órgão, ração, coleira…"></label>
+    <label>Compensa?
+      <select id="ver">
+        <option value="ok">compensa + avaliar</option><option value="COMPENSA">só as que compensam</option>
+        <option value="">todas (inclui não compensa)</option><option value="NÃO COMPENSA">só as que não compensam</option>
+      </select>
+    </label>
+    <label>Produto
+      <select id="cat"><option value="">todos</option><option>Ração e petiscos</option><option>Higiene e limpeza pet</option><option>Acessórios, contenção e canil</option><option>Medicamentos e insumos veterinários</option></select>
+    </label>
+    <label>Estado<select id="uf"><option value="">todos</option></select></label>
+    <label><span>Até <span id="kmv"></span> km</span><input type="range" id="km" min="0" max="500" step="25" value="500"></label>
+    <label>Valor máximo
+      <select id="vmax">
+        <option value="">qualquer</option><option value="80000">até R$ 80 mil (cota ME)</option>
+        <option value="300000">até R$ 300 mil</option><option value="1000000">até R$ 1 mi</option>
+      </select>
+    </label>
+    <label>Ordenar
+      <select id="ord"><option value="melhor">melhor oportunidade</option><option value="nota">maior nota</option><option value="enc">encerra primeiro</option><option value="km">mais perto</option><option value="valor">maior valor</option></select>
+    </label>
+    <label class="chk"><input type="checkbox" id="me"> só ME/EPP</label>
+    <label class="chk"><input type="checkbox" id="prazo" checked> esconder as que encerram em menos de 2 dias</label>
+  </div>
+
+  <div class="lista" id="lista"></div>
+
+  <details class="info">
+    <summary>Como funciona a busca, a análise e a nota</summary>
+    <p><b>Busca</b>: todo dia às 6h o robô consulta o <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a> (onde as prefeituras publicam as licitações da Lei 14.133): pregões e dispensas com proposta aberta. Ficam só os órgãos <b>municipais</b> (prefeituras, fundos, autarquias, consórcios) dentro do raio, e só compras de <b>produto pet</b>: ração e petiscos, higiene, acessórios/contenção/canil e medicamentos/insumos veterinários. Serviço (castração, clínica, recolhimento) e ração para gado, peixe ou frango são descartados.</p>
+    <p><b>Compensa?</b> Para cada licitação o robô baixa a lista de itens do PNCP (quanto do valor é pet, itens exclusivos ME/EPP) e lê o edital/termo de referência, conferindo:</p>
+    <ul>
+      <li>exclusiva ME/EPP ou cota reservada;</li>
+      <li>amostra obrigatória e laudo de análise da ração;</li>
+      <li>prazo de entrega × distância, entrega parcelada;</li>
+      <li>atestado de capacidade técnica, licença sanitária, registro no MAPA e responsável técnico veterinário × o que a empresa já tem (no <code>perfil.json</code>);</li>
+      <li>capital/patrimônio líquido mínimo, índices contábeis, garantia de proposta, "não aceita similar";</li>
+      <li>sessão presencial longe e valor pequeno para entregar longe (frete).</li>
+    </ul>
+    <p>❌ <b>Não compensa</b>: algo impede (ex.: nenhum item é pet, registro do estabelecimento no MAPA para medicamento). ⚠️ <b>Avaliar</b>: dá para entrar, mas há custo ou risco a pesar. 📄 <b>Ler edital</b>: o arquivo não pôde ser lido. ✅ <b>Compensa</b>: nada encontrado contra.</p>
+    <p><b>Nota (0 a 100)</b>: produto (40 ração/higiene/acessório · 25 medicamento veterinário) + distância (20 até 150 km · 13 até 300 · 6 até 500) + valor da parte pet (15 entre R$ 3 mil e R$ 300 mil · 8 até R$ 1 mi) + 10 se exclusiva ME/EPP + 5 se dispensa + 5 se há pelo menos 3 dias para preparar; −10 se a maior parte dos itens não é pet.</p>
+    <p><b>Registro de preços</b> não é descartado: em compra de produto é o normal (a prefeitura compra aos poucos durante 12 meses). A cidade é a do órgão: confira no edital o local de entrega.</p>
+  </details>
+</main>
+
+<script>
+const R$ = v => v > 0 ? v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0}) : 'valor sigiloso';
+const R2 = v => (v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const norm = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D = null;
+
+const ORD = {'COMPENSA':0,'AVALIAR':1,'LER EDITAL':2,'NÃO COMPENSA':3};
+const VER = {'COMPENSA':['v-ok','✅ Compensa'],'AVALIAR':['v-av','⚠️ Avaliar'],'LER EDITAL':['v-ler','📄 Ler edital'],'NÃO COMPENSA':['v-no','❌ Não compensa']};
+const ICO = {bloqueio:'❌',alerta:'⚠️',conferir:'❓',ok:'✅',info:'ℹ️'};
+const veredito = a => (a.analise && a.analise.veredito) || 'LER EDITAL';
+const ehME = a => /ME\/EPP/.test(a.alertas||'') || ((a.itens||{}).exclusivos_me > 0);
+function dias(iso){ return (new Date(iso) - new Date()) / 864e5; }
+function encTxt(iso){
+  const d = new Date(iso); if (isNaN(d)) return '';
+  return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'}) + ' ' + d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+}
+function blocoItens(a){
+  const r = a.itens; if (!r || !(r.itens_pet||[]).length) return '';
+  return `<details class="analise"><summary>Itens pet (${r.n_pet} de ${r.n_itens})</summary>
+    <table class="itens"><tr><th>#</th><th>Item</th><th class="n">Qtd</th><th class="n">Unit. est.</th><th class="n">Total</th></tr>
+    ${r.itens_pet.map(x => `<tr><td>${esc(x.n)}</td><td>${esc(x.desc)}${/exclusiv/i.test(x.me)?' <span class="tag me">ME/EPP</span>':''}</td><td class="n">${(x.qtd||0).toLocaleString('pt-BR')} ${esc(x.un)}</td><td class="n">${R2(x.vu)}</td><td class="n">${R2(x.vt)}</td></tr>`).join('')}
+    </table></details>`;
+}
+function blocoAnalise(a){
+  const an = a.analise; if (!an || !(an.pontos||[]).length) return '';
+  const resumo = an.pontos.filter(p => ['bloqueio','alerta','conferir'].includes(p.nivel)).slice(0,2).map(p => ICO[p.nivel]+' '+esc(p.texto)).join('<br>');
+  const lidos = (an.lidos||[]).length ? `<div class="lidos">Documentos lidos: ${an.lidos.map(esc).join(' · ')}</div>` : '';
+  return `${resumo ? `<div class="resumo">${resumo}</div>` : ''}
+    <details class="analise"><summary>Análise do edital (${an.pontos.length} pontos)</summary>
+      <ul>${an.pontos.map(p => `<li><span>${ICO[p.nivel]||''}</span><div>${esc(p.texto)}${p.trecho ? `<q>${esc(p.trecho)}</q>` : ''}</div></li>`).join('')}</ul>
+      ${lidos}<div class="lidos">Leitura automática: confira no edital antes de decidir.</div>
+    </details>`;
+}
+function ir(id){
+  ['q','cat','uf'].forEach(k => document.getElementById(k).value = '');
+  document.getElementById('ver').value = ''; document.getElementById('prazo').checked = false; document.getElementById('me').checked = false;
+  document.getElementById('km').value = document.getElementById('km').max; document.getElementById('vmax').value = '';
+  render();
+  const el = document.getElementById('i-' + id); if (!el) return;
+  el.scrollIntoView({behavior:'smooth'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2200);
+}
+
+function renderTop(){
+  const ids = D.melhores || [];
+  const it = ids.map(id => D.itens.find(a => a.controle_pncp === id)).filter(a => a && dias(a.encerramento_iso) > 0);
+  const el = document.getElementById('top');
+  if (!it.length){ el.innerHTML = '<div class="vazio">Nenhuma licitação pet que compense hoje (com pelo menos 2 dias de prazo).</div>'; return; }
+  el.innerHTML = it.map((a,i) => `<div class="tcard" data-id="${esc(a.controle_pncp)}">
+    <div class="row"><span class="pos">#${i+1} · NOTA ${a.nota}</span><span class="ver ${VER[veredito(a)][0]}">${VER[veredito(a)][1]}</span></div>
+    <div class="o">${esc(a.objeto)}</div>
+    <div class="m"><b>${esc(a.municipio)}</b> · ${a.km_estrada} km${a.novo?' · <b style="color:var(--alta)">NOVA</b>':''}</div>
+    <div class="row"><b>${R$(a.valor_pet || a.valor)}</b><span class="m">encerra ${encTxt(a.encerramento_iso)}</span></div>
+  </div>`).join('');
+  el.querySelectorAll('.tcard').forEach(c => c.addEventListener('click', () => ir(c.dataset.id)));
+}
+
+function render(){
+  const q = norm(document.getElementById('q').value);
+  const ver = document.getElementById('ver').value;
+  const cat = document.getElementById('cat').value;
+  const uf = document.getElementById('uf').value;
+  const km = +document.getElementById('km').value;
+  const vmax = +document.getElementById('vmax').value || Infinity;
+  const ord = document.getElementById('ord').value;
+  const me = document.getElementById('me').checked;
+  const prazo = document.getElementById('prazo').checked;
+  document.getElementById('kmv').textContent = km;
+  const top = new Set(D.melhores || []);
+
+  let it = D.itens.filter(a => dias(a.encerramento_iso) > 0)
+    .filter(a => !prazo || dias(a.encerramento_iso) >= 2)
+    .filter(a => !ver || (ver === 'ok' ? veredito(a) !== 'NÃO COMPENSA' : veredito(a) === ver))
+    .filter(a => !cat || (a.categorias||'').includes(cat))
+    .filter(a => !uf || a.municipio.endsWith('/' + uf))
+    .filter(a => a.km_estrada <= km)
+    .filter(a => (a.valor_pet || a.valor || 0) <= vmax)
+    .filter(a => !me || ehME(a))
+    .filter(a => !q || norm(a.municipio + ' ' + a.orgao + ' ' + a.objeto + ' ' + a.categorias + ' ' + ((a.itens||{}).itens_pet||[]).map(x=>x.desc).join(' ')).includes(q));
+
+  const s = {melhor:(a,b)=>(ORD[veredito(a)]-ORD[veredito(b)])||b.nota-a.nota||a.encerramento_iso.localeCompare(b.encerramento_iso),
+             nota:(a,b)=>b.nota-a.nota||a.encerramento_iso.localeCompare(b.encerramento_iso),
+             enc:(a,b)=>a.encerramento_iso.localeCompare(b.encerramento_iso),
+             km:(a,b)=>a.km_estrada-b.km_estrada, valor:(a,b)=>(b.valor_pet||b.valor||0)-(a.valor_pet||a.valor||0)}[ord];
+  it.sort(s);
+
+  const el = document.getElementById('lista');
+  if (!it.length){ el.innerHTML = '<div class="vazio">Nenhuma licitação com esses filtros.</div>'; return; }
+  el.innerHTML = it.map(a => {
+    const urg = dias(a.encerramento_iso) < 3;
+    const tags = [];
+    if (top.has(a.controle_pncp)) tags.push('<span class="tag top">🏆 TOP DO DIA</span>');
+    if (a.novo) tags.push('<span class="tag novo">NOVA</span>');
+    if (ehME(a)) tags.push('<span class="tag me">ME/EPP</span>');
+    if (a.srp) tags.push('<span class="tag">Registro de preços</span>');
+    tags.push(`<span class="tag">${esc(a.modalidade)} ${esc(a.numero)}</span>`);
+    (a.categorias||'').split('; ').filter(Boolean).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
+    (a.alertas||'').split('; ').filter(Boolean).filter(x=>!/ENCERRA|ME\/EPP/.test(x))
+      .forEach(x => tags.push(`<span class="tag ${/grande|sigiloso|baixo|não é pet/.test(x)?'risk':''}">${esc(x)}</span>`));
+    const vp = a.valor_pet && Math.abs(a.valor_pet - a.valor) > 1 ? `<div class="vpet">parte pet: ${R$(a.valor_pet)}</div>` : '';
+    return `<article class="item ${esc(a.prioridade)} ${VER[veredito(a)][0]}" id="i-${esc(a.controle_pncp)}">
+      <div class="nota">${a.nota}<small>${esc(a.prioridade)}</small></div>
+      <div>
+        <div class="meta"><b>${esc(a.municipio)}</b> · ${a.km_estrada} km · ${esc(a.orgao)}</div>
+        <div class="obj">${esc(a.objeto)}</div>
+        <div class="tags"><span class="ver ${VER[veredito(a)][0]}">${VER[veredito(a)][1]}</span>${tags.join('')}</div>
+        ${blocoAnalise(a)}
+        ${blocoItens(a)}
+      </div>
+      <div class="dir">
+        <div class="valor">${R$(a.valor)}</div>${vp}
+        <div class="enc ${urg?'urg':''}">encerra ${encTxt(a.encerramento_iso)}</div>
+        <div class="acoes">
+          ${a.edital ? `<a class="btn" href="${esc(a.edital)}" target="_blank" rel="noopener">📄 Baixar edital</a>` : ''}
+          ${a.link_sistema ? `<a class="btn sec" href="${esc(a.link_sistema)}" target="_blank" rel="noopener">➜ Ir para a licitação</a>` : ''}
+          ${a.link_pncp ? `<a class="btn ter" href="${esc(a.link_pncp)}" target="_blank" rel="noopener">Ver no PNCP</a>` : ''}
+        </div>
+        ${(a.documentos||[]).length > 1 ? `<details class="docs"><summary>${a.documentos.length} documentos</summary>${a.documentos.map(d=>`<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.titulo)}</a>`).join('')}</details>` : ''}
+      </div>
+    </article>`;
+  }).join('');
+}
+
+fetch('dados/radar.json', {cache:'no-store'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  D = d;
+  const abertos = d.itens.filter(a => dias(a.encerramento_iso) > 0);
+  document.getElementById('sub').textContent =
+    `Atualizado em ${d.atualizado} · compras municipais de produtos pet com proposta aberta em ${d.ufs.join(', ')} a até ${d.raio_km} km de ${d.origem} · fonte: PNCP`;
+  const ufSel = document.getElementById('uf');
+  d.ufs.forEach(u => ufSel.insertAdjacentHTML('beforeend', `<option>${esc(u)}</option>`));
+  const km = document.getElementById('km'); km.max = d.raio_km; km.value = d.raio_km;
+  document.getElementById('stats').innerHTML = [
+    [d.analisadas.toLocaleString('pt-BR'), 'licitações abertas lidas'],
+    [abertos.length, 'de produtos pet (municipais)'],
+    [abertos.filter(a=>veredito(a)==='COMPENSA').length, '✅ compensam'],
+    [abertos.filter(a=>veredito(a)==='AVALIAR').length, '⚠️ para avaliar'],
+    [abertos.filter(a=>ehME(a)).length, 'ME/EPP'],
+    [abertos.filter(a=>a.novo).length, 'novas desde a última busca'],
+  ].map(([n,t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
+  ['q','ver','cat','uf','km','vmax','ord','me','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  renderTop();
+  render();
+}).catch(() => {
+  document.getElementById('sub').textContent = 'Ainda sem dados: a primeira busca roda no GitHub (aba Actions) e leva de 20 a 60 minutos.';
+  document.getElementById('top').innerHTML = '<div class="vazio">Aguardando a primeira busca.</div>';
+});
+</script>
+</body>
+</html>

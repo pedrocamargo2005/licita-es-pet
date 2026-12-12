@@ -1,0 +1,62 @@
+name: Radar Pet
+
+on:
+  schedule:
+    - cron: "7 9 * * *"      # todo dia, 06:07 de Brasília: busca + análise + aviso das melhores
+  workflow_dispatch:          # botão "Run workflow": busca completa na hora
+  push:                       # mudou o robô ou o perfil: refaz a análise (ou a 1ª busca, se ainda não há dados)
+    branches: [main]
+    paths: ["radar_pet.py", "analise_edital.py", "perfil.json"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: radar-pet
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar leitor de PDF
+        run: pip install pypdf
+      - name: Busca completa + análise
+        if: github.event_name != 'push' || hashFiles('docs/dados/radar.json') == ''
+        run: python radar_pet.py --saida docs/dados 2>&1 | tee docs/dados/log.txt
+      - name: Reanálise (mudou o robô ou o perfil)
+        if: github.event_name == 'push' && hashFiles('docs/dados/radar.json') != ''
+        run: python radar_pet.py --saida docs/dados --reanalisar 2>&1 | tee docs/dados/log.txt
+      - name: Publicar no site
+        if: always()
+        run: |
+          git config user.name "radar-pet-bot"
+          git config user.email "radar-pet-bot@users.noreply.github.com"
+          git add docs/dados
+          git commit -m "Radar Pet $(TZ=America/Sao_Paulo date +'%d/%m/%Y %H:%M')" || echo "nada mudou"
+          git pull --rebase -q origin main || true
+          git push
+      - name: Resumo da rodada
+        if: always()
+        run: cat docs/dados/melhores.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Avisar as melhores do dia (issue = e-mail do GitHub)
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f docs/dados/melhores.md ] || exit 0
+          gh label create radar-pet --color E07A2F --description "Melhores licitações pet do dia" --force || true
+          for n in $(gh issue list --label radar-pet --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Substituída pela lista de hoje." || true
+          done
+          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          { echo "**Site:** $SITE"; echo; cat docs/dados/melhores.md; } > /tmp/corpo.md
+          gh issue create --label radar-pet \
+            --title "🐾 Melhores licitações pet · $(TZ=America/Sao_Paulo date +'%d/%m/%Y')" \
+            --body-file /tmp/corpo.md
