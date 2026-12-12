@@ -11,7 +11,7 @@ Passos (mesmos do radar de obras, com os filtros pet):
 4. Para cada candidato com palavra pet no objeto (ração, cães, gatos, coleira, canil, zoonoses, veterinário, pet…):
    abrir o `ProcessView`, pegar `ProductOrService` (objeto), `TotalBaseValue`, `IsMeExclusive`, `ContractKind`,
    `ProposalAnalysisStart` e os arquivos (`/Process/ProcessFiles`, links do blob).
-   **Registro de preços NÃO é descartado** no radar pet.
+   **Descartar registro de preços** (ContractKind = "REGISTRO DE PREÇO"): só compras diretas.
 5. Gravar em `bll/varredura.json` no formato compacto:
    `{"data":"dd/mm/aaaa hh:mm","lidos":N,"itens":[{"p":promotor,"n":número,"m":modalidade,"c":"CIDADE-UF","o":objeto,"v":"R$ …","me":"SIM/NÃO","f":"dd/mm/aaaa hh:mm","t":ContractKind,"l":param1 do ProcessView,"a":["titulo~<id do blob>.pdf"]}]}`
 6. Commit + push. O GitHub analisa só os novos, tira o que já veio pelo PNCP e publica com o selo **BLL**.

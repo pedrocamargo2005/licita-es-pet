@@ -411,6 +411,20 @@ def ler_editais(achados, perfil, anterior, forcar=False):
         renotar(a, perfil)
 
 
+def tirar_registro_de_precos(achados, perfil, contagem):
+    """Tira as licitações de registro de preços (pelo PNCP, pelo objeto ou pelo texto do edital):
+    só queremos compra direta."""
+    if not perfil.get("excluir_registro_de_precos"):
+        return achados
+    fica = []
+    for a in achados:
+        if a.get("srp") or (a.get("analise") or {}).get("srp_texto"):
+            contagem["registro de preços"] = contagem.get("registro de preços", 0) + 1
+        else:
+            fica.append(a)
+    return fica
+
+
 def ordenar(achados):
     achados.sort(key=lambda a: (ORDEM_VEREDITO.get((a.get("analise") or {}).get("veredito"), 2),
                                 -a["nota"], a.get("encerramento_iso") or ""))
@@ -572,6 +586,8 @@ def converter_bll(item, perfil, cidades):
     except ValueError:
         valor = 0.0
     srp = "registro de preco" in ae.norm(item.get("tipo", "") + " " + objeto)
+    if srp and perfil.get("excluir_registro_de_precos"):
+        return None, "registro de preços"
     forca = "A" if any(f == "A" for f, *_ in cats) else "B"
     fim = item.get("fim") or ""
     try:
@@ -669,7 +685,9 @@ def main():
             for a in achados:
                 a.pop("itens", None)
         achados = juntar_bll(achados, args.bll, perfil, contagem)
+        achados = tirar_registro_de_precos(achados, perfil, contagem)
         ler_editais(achados, perfil, {} if not args.so_novos else anterior, forcar=not args.so_novos)
+        achados = tirar_registro_de_precos(achados, perfil, contagem)
         ordenar(achados)
         gravar(achados, perfil, args.saida, {a["controle_pncp"] for a in achados if a.get("novo") or
                                              a["controle_pncp"] not in anterior},
@@ -712,6 +730,7 @@ def main():
             a.setdefault("edital", "")
     else:
         ler_editais(achados, perfil, anterior)
+        achados = tirar_registro_de_precos(achados, perfil, contagem)
     ordenar(achados)
     gravar(achados, perfil, args.saida, novos, contagem, len(unicos))
     os.makedirs(args.saida, exist_ok=True)
