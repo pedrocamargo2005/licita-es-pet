@@ -31,7 +31,9 @@ jobs:
         run: pip install pypdf
       - name: Busca completa + análise
         if: github.event_name != 'push' || hashFiles('docs/dados/radar.json') == ''
-        run: python radar_pet.py --saida docs/dados --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+        run: |
+          mkdir -p docs/dados
+          python radar_pet.py --saida docs/dados --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
       - name: Reanálise (mudou o robô/perfil) ou varredura do BLL (só os novos)
         if: github.event_name == 'push' && hashFiles('docs/dados/radar.json') != ''
         run: |
@@ -48,7 +50,7 @@ jobs:
           git config user.email "radar-pet-bot@users.noreply.github.com"
           git add docs/dados
           git commit -m "Radar Pet $(TZ=America/Sao_Paulo date +'%d/%m/%Y %H:%M')" || echo "nada mudou"
-          git pull --rebase -q origin main || true
+          git pull --rebase -X theirs -q origin main || { git checkout --theirs docs/dados 2>/dev/null; git add docs/dados; GIT_EDITOR=true git rebase --continue; }
           git push
       - name: Resumo da rodada
         if: always()
