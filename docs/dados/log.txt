@@ -1,10 +1,318 @@
 Radar de licitações pet e escritório - compras municipais e estaduais
-BLL: 12 processos lidos, 6 novos que não estavam no PNCP.
-Lendo itens e editais de 73 licitações (4 ao mesmo tempo)...
-  68/73 São Sebastião da Grama/SP    AVALIAR
-  69/73 Parapuã/SP                   AVALIAR
-  70/73 Matos Costa/SC               AVALIAR
-  71/73 Cafeara/PR                   AVALIAR
-  72/73 Alto Piquiri/PR              AVALIAR
-  73/73 Bela Vista do Toldo/SC       AVALIAR
-Reanálise concluída: 72 licitações.
+Consultando o buscador do PNCP pelas palavras pet e de escritório...
+   campos do buscador: amparo_legal_id, amparo_legal_nome, ano, aplicabilidade_margem_preferencia, aplicabilidade_margem_preferencia_adicional, aplicabilidade_margem_preferencia_normal, cancelado, chave_nfe, codigo_ibge, createdAt, criterio_julgamento_id, criterio_julgamento_nome, data_assinatura, data_atualizacao_pncp, data_fim_recebimento_propostas, data_fim_vigencia, data_inicio_recebimento_propostas, data_inicio_vigencia, data_publicacao_pncp, description, doc_type, document_type, esfera_id, esfera_nome, exigencia_conteudo_nacional, fonte_orcamentaria_id, fonte_orcamentaria_nome, fornecedor_id, fornecedor_ni, fornecedor_nome, fornecedor_subcontratado_id, fornecedor_subcontratado_ni, fornecedor_subcontratado_nome, fornecedor_subcontratado_tipo_pessoa, fornecedor_tipo_pessoa, id, incentivo_produtivo_basico, index, indicador_orcamento_sigiloso, informacao_complementar, item_url, link_processo_eletronico, link_sistema_origem, modalidade_licitacao_id, modalidade_licitacao_nome, modo_disputa_id, modo_disputa_nome, municipio_id, municipio_nome, normativo_base_id, normativo_base_nome, numero, numero_contratacao, numero_contrato_empenho, numero_controle_pncp, numero_sequencial, numero_sequencial_compra_ata, orgao_cnpj, orgao_id, orgao_nome, orgao_subrogado_cnpj, orgao_subrogado_id, orgao_subrogado_nome, permite_adesao, poder_id, poder_nome, possui_emenda_parlamentar, possui_nfe, prazo_manifestacao_interesse, site_url, situacao_id, situacao_nome, srp, tem_ata_registro_preco, tem_contrato_empenho, tem_nfe_contrato, tem_resultado, tipo_contrato_id, tipo_contrato_nome, tipo_id, tipo_item_irp, tipo_margem_preferencia, tipo_margem_preferencia_id, tipo_margem_preferencia_nome, tipo_nome, title, uf, unidade_codigo, unidade_id, unidade_nome, unidade_subrogada_codigo, unidade_subrogada_id, unidade_subrogada_municipio_id, unidade_subrogada_municipio_nome, unidade_subrogada_nome, unidade_subrogada_uf, usuario_id, usuario_nome, valor_global, valor_total_estimado, valor_total_homologado
+  busca 'racao' pág. 1: 99 resultados (total 99)
+  busca 'racoes' pág. 1: 21 resultados (total 21)
+  busca 'pet' pág. 1: 100 resultados (total 503)
+  busca 'pet' pág. 2: 100 resultados (total 503)
+  busca 'pet' pág. 3: 100 resultados (total 503)
+  busca 'pet' pág. 4: 100 resultados (total 503)
+  busca 'caes' pág. 1: 100 resultados (total 279)
+  busca 'caes' pág. 2: 100 resultados (total 279)
+  busca 'caes' pág. 3: 79 resultados (total 279)
+  busca 'gatos' pág. 1: 100 resultados (total 358)
+  busca 'gatos' pág. 2: 100 resultados (total 358)
+  busca 'gatos' pág. 3: 100 resultados (total 358)
+  busca 'gatos' pág. 4: 58 resultados (total 358)
+  busca 'felinos' pág. 1: 100 resultados (total 136)
+  busca 'felinos' pág. 2: 36 resultados (total 136)
+  busca 'caninos' pág. 1: 100 resultados (total 180)
+  busca 'caninos' pág. 2: 80 resultados (total 180)
+  busca 'coleira' pág. 1: 14 resultados (total 14)
+  busca 'coleiras' pág. 1: 14 resultados (total 14)
+  busca 'canil' pág. 1: 38 resultados (total 38)
+  busca 'zoonoses' pág. 1: 58 resultados (total 58)
+  busca 'veterinario' pág. 1: 100 resultados (total 359)
+  busca 'veterinario' pág. 2: 100 resultados (total 359)
+  busca 'veterinario' pág. 3: 100 resultados (total 359)
+  busca 'veterinario' pág. 4: 59 resultados (total 359)
+  busca 'veterinarios' pág. 1: 100 resultados (total 359)
+  busca 'veterinarios' pág. 2: 100 resultados (total 359)
+  busca 'veterinarios' pág. 3: 100 resultados (total 359)
+  busca 'veterinarios' pág. 4: 59 resultados (total 359)
+  busca 'veterinaria' pág. 1: 100 resultados (total 275)
+  busca 'veterinaria' pág. 2: 100 resultados (total 275)
+  busca 'veterinaria' pág. 3: 75 resultados (total 275)
+  busca 'animais' pág. 1: 100 resultados (total 695)
+  busca 'animais' pág. 2: 100 resultados (total 695)
+  busca 'animais' pág. 3: 100 resultados (total 695)
+  busca 'animais' pág. 4: 100 resultados (total 695)
+  busca 'animais' pág. 5: 100 resultados (total 695)
+  busca 'animais' pág. 6: 100 resultados (total 695)
+  busca 'animais' pág. 7: 95 resultados (total 695)
+  busca 'bem estar animal' pág. 1: 100 resultados (total 170)
+  busca 'bem estar animal' pág. 2: 70 resultados (total 170)
+  busca 'areia higienica' pág. 1: 100 resultados (total 394)
+  busca 'areia higienica' pág. 2: 100 resultados (total 394)
+  busca 'areia higienica' pág. 3: 100 resultados (total 394)
+  busca 'areia higienica' pág. 4: 94 resultados (total 394)
+  busca 'tapete higienico' pág. 1: 91 resultados (total 91)
+  busca 'antipulgas' pág. 1: 7 resultados (total 7)
+  busca 'vermifugo' pág. 1: 28 resultados (total 28)
+  busca 'vacina antirrabica' pág. 1: 35 resultados (total 35)
+  busca 'microchip' pág. 1: 56 resultados (total 56)
+  busca 'caixa de transporte' pág. 1: 100 resultados (total 1238)
+  busca 'caixa de transporte' pág. 2: 100 resultados (total 1238)
+  busca 'caixa de transporte' pág. 3: 100 resultados (total 1238)
+  busca 'caixa de transporte' pág. 4: 100 resultados (total 1238)
+  busca 'caixa de transporte' pág. 5: 100 resultados (total 1238)
+  busca 'focinheira' pág. 1: 9 resultados (total 9)
+  busca 'petiscos' pág. 1: 10 resultados (total 10)
+  busca 'material de escritorio' pág. 1: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 2: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 3: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 4: 100 resultados (total 484)
+  busca 'material de escritorio' pág. 5: 84 resultados (total 484)
+  busca 'material de expediente' pág. 1: 100 resultados (total 217)
+  busca 'material de expediente' pág. 2: 100 resultados (total 217)
+  busca 'material de expediente' pág. 3: 17 resultados (total 217)
+  busca 'papelaria' pág. 1: 100 resultados (total 2134)
+  busca 'papelaria' pág. 2: 100 resultados (total 2134)
+  busca 'papelaria' pág. 3: 100 resultados (total 2134)
+  busca 'papelaria' pág. 4: 100 resultados (total 2134)
+  busca 'papelaria' pág. 5: 100 resultados (total 2134)
+  busca 'papelaria' pág. 6: 100 resultados (total 2134)
+  busca 'papelaria' pág. 7: 100 resultados (total 2134)
+  busca 'papelaria' pág. 8: 100 resultados (total 2134)
+  busca 'papelaria' pág. 9: 100 resultados (total 2134)
+  busca 'papelaria' pág. 10: 100 resultados (total 2134)
+  busca 'papelaria' pág. 11: 100 resultados (total 2134)
+  busca 'papelaria' pág. 12: 100 resultados (total 2134)
+  busca 'papelaria' pág. 13: 100 resultados (total 2134)
+  busca 'papelaria' pág. 14: 100 resultados (total 2134)
+  busca 'papelaria' pág. 15: 100 resultados (total 2134)
+  busca 'papelaria' pág. 16: 100 resultados (total 2134)
+  busca 'papelaria' pág. 17: 100 resultados (total 2134)
+  busca 'papelaria' pág. 18: 100 resultados (total 2134)
+  busca 'papelaria' pág. 19: 100 resultados (total 2134)
+  busca 'papelaria' pág. 20: 100 resultados (total 2134)
+  busca 'papelaria' pág. 21: 100 resultados (total 2134)
+  busca 'papelaria' pág. 22: 34 resultados (total 2134)
+  busca 'material escolar' pág. 1: 100 resultados (total 902)
+  busca 'kit escolar' pág. 1: 100 resultados (total 395)
+  busca 'kit escolar' pág. 2: 100 resultados (total 395)
+  busca 'kit escolar' pág. 3: 100 resultados (total 395)
+  busca 'kit escolar' pág. 4: 95 resultados (total 395)
+  busca 'caneta' pág. 1: 100 resultados (total 808)
+  busca 'caneta' pág. 2: 100 resultados (total 808)
+  busca 'caneta' pág. 3: 100 resultados (total 808)
+  busca 'caneta' pág. 4: 100 resultados (total 808)
+  busca 'caneta' pág. 5: 100 resultados (total 808)
+  busca 'caneta' pág. 6: 100 resultados (total 808)
+  busca 'caneta' pág. 7: 100 resultados (total 808)
+  busca 'caneta' pág. 8: 100 resultados (total 808)
+  busca 'caneta' pág. 9: 8 resultados (total 808)
+  busca 'lapis' pág. 1: 100 resultados (total 493)
+  busca 'lapis' pág. 2: 100 resultados (total 493)
+  busca 'lapis' pág. 3: 100 resultados (total 493)
+  busca 'lapis' pág. 4: 100 resultados (total 493)
+  busca 'lapis' pág. 5: 93 resultados (total 493)
+  busca 'papel sulfite' pág. 1: 100 resultados (total 270)
+  busca 'papel sulfite' pág. 2: 100 resultados (total 270)
+  busca 'papel sulfite' pág. 3: 70 resultados (total 270)
+  busca 'papel a4' pág. 1: 100 resultados (total 571)
+  busca 'papel a4' pág. 2: 100 resultados (total 571)
+  busca 'papel a4' pág. 3: 100 resultados (total 571)
+  busca 'papel a4' pág. 4: 100 resultados (total 571)
+  busca 'papel a4' pág. 5: 100 resultados (total 571)
+  busca 'papel a4' pág. 6: 71 resultados (total 571)
+  busca 'toner' pág. 1: 100 resultados (total 219)
+  busca 'toner' pág. 2: 100 resultados (total 219)
+  busca 'toner' pág. 3: 19 resultados (total 219)
+  busca 'cartucho' pág. 1: 100 resultados (total 296)
+  busca 'cartucho' pág. 2: 100 resultados (total 296)
+  busca 'cartucho' pág. 3: 96 resultados (total 296)
+  busca 'cachorro' pág. 1: 100 resultados (total 388)
+  busca 'cachorro' pág. 2: 100 resultados (total 388)
+  busca 'cachorro' pág. 3: 100 resultados (total 388)
+  busca 'cachorro' pág. 4: 88 resultados (total 388)
+  busca 'cachorros' pág. 1: 100 resultados (total 388)
+  busca 'cachorros' pág. 2: 100 resultados (total 388)
+  busca 'cachorros' pág. 3: 100 resultados (total 388)
+  busca 'cachorros' pág. 4: 88 resultados (total 388)
+  busca 'gato' pág. 1: 100 resultados (total 358)
+  busca 'gato' pág. 2: 100 resultados (total 358)
+  busca 'gato' pág. 3: 100 resultados (total 358)
+  busca 'gato' pág. 4: 58 resultados (total 358)
+  busca 'cao' pág. 1: 100 resultados (total 143)
+  busca 'cao' pág. 2: 43 resultados (total 143)
+  busca 'cadela' pág. 1: 24 resultados (total 24)
+  busca 'canina' pág. 1: 100 resultados (total 180)
+  busca 'canina' pág. 2: 80 resultados (total 180)
+  busca 'felina' pág. 1: 100 resultados (total 136)
+  busca 'felina' pág. 2: 36 resultados (total 136)
+  busca 'animal domestico' pág. 1: 100 resultados (total 226)
+  busca 'animal domestico' pág. 2: 100 resultados (total 226)
+  busca 'animal domestico' pág. 3: 26 resultados (total 226)
+  busca 'animais domesticos' pág. 1: 66 resultados (total 66)
+  busca 'animais de estimacao' pág. 1: 34 resultados (total 34)
+  busca 'abrigo de animais' pág. 1: 37 resultados (total 37)
+  busca 'canil municipal' pág. 1: 30 resultados (total 30)
+  busca 'centro de zoonoses' pág. 1: 15 resultados (total 15)
+  busca 'alimento para animais' pág. 1: 100 resultados (total 356)
+  busca 'alimento para animais' pág. 2: 100 resultados (total 356)
+  busca 'alimento para animais' pág. 3: 100 resultados (total 356)
+  busca 'alimento para animais' pág. 4: 56 resultados (total 356)
+  busca 'racao canina' pág. 1: 9 resultados (total 9)
+  busca 'racao felina' pág. 1: 6 resultados (total 6)
+  busca 'areia para gatos' pág. 1: 61 resultados (total 61)
+  busca 'shampoo veterinario' pág. 1: 8 resultados (total 8)
+  busca 'medicamentos veterinarios' pág. 1: 100 resultados (total 257)
+  busca 'medicamentos veterinarios' pág. 2: 100 resultados (total 257)
+  busca 'medicamentos veterinarios' pág. 3: 57 resultados (total 257)
+  busca 'pet shop' pág. 1: 12 resultados (total 12)
+  busca 'materiais de escritorio' pág. 1: 100 resultados (total 376)
+  busca 'materiais de escritorio' pág. 2: 100 resultados (total 376)
+  busca 'materiais de escritorio' pág. 3: 100 resultados (total 376)
+  busca 'materiais de escritorio' pág. 4: 76 resultados (total 376)
+  busca 'materiais de expediente' pág. 1: 100 resultados (total 190)
+  busca 'materiais de expediente' pág. 2: 90 resultados (total 190)
+  busca 'material de papelaria' pág. 1: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 2: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 3: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 4: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 5: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 6: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 7: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 8: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 9: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 10: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 11: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 12: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 13: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 14: 100 resultados (total 1495)
+  busca 'material de papelaria' pág. 15: 95 resultados (total 1495)
+  busca 'materiais escolares' pág. 1: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 2: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 3: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 4: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 5: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 6: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 7: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 8: 100 resultados (total 876)
+  busca 'materiais escolares' pág. 9: 76 resultados (total 876)
+  busca 'canetas' pág. 1: 100 resultados (total 808)
+  busca 'canetas' pág. 2: 100 resultados (total 808)
+  busca 'canetas' pág. 3: 100 resultados (total 808)
+  busca 'canetas' pág. 4: 100 resultados (total 808)
+  busca 'canetas' pág. 5: 100 resultados (total 808)
+  busca 'canetas' pág. 6: 100 resultados (total 808)
+  busca 'canetas' pág. 7: 100 resultados (total 808)
+  busca 'canetas' pág. 8: 100 resultados (total 808)
+  busca 'canetas' pág. 9: 8 resultados (total 808)
+  busca 'caderno' pág. 1: 100 resultados (total 354)
+  busca 'caderno' pág. 2: 100 resultados (total 354)
+  busca 'caderno' pág. 3: 100 resultados (total 354)
+  busca 'caderno' pág. 4: 54 resultados (total 354)
+  busca 'cadernos' pág. 1: 100 resultados (total 354)
+  busca 'cadernos' pág. 2: 100 resultados (total 354)
+  busca 'cadernos' pág. 3: 100 resultados (total 354)
+  busca 'cadernos' pág. 4: 54 resultados (total 354)
+  busca 'papel sulfite a4' pág. 1: 100 resultados (total 222)
+  busca 'papel sulfite a4' pág. 2: 100 resultados (total 222)
+  busca 'papel sulfite a4' pág. 3: 22 resultados (total 222)
+  busca 'resma' pág. 1: 100 resultados (total 122)
+  busca 'resma' pág. 2: 22 resultados (total 122)
+  busca 'grampeador' pág. 1: 100 resultados (total 264)
+  busca 'pasta' pág. 1: 100 resultados (total 1081)
+  busca 'pasta' pág. 2: 100 resultados (total 1081)
+  busca 'pasta' pág. 3: 100 resultados (total 1081)
+  busca 'pasta' pág. 4: 100 resultados (total 1081)
+  busca 'pasta' pág. 5: 100 resultados (total 1081)
+  busca 'pasta' pág. 6: 100 resultados (total 1081)
+  busca 'pasta' pág. 7: 100 resultados (total 1081)
+  busca 'pasta' pág. 8: 100 resultados (total 1081)
+  busca 'pasta' pág. 9: 100 resultados (total 1081)
+  busca 'pasta' pág. 10: 100 resultados (total 1081)
+  busca 'envelope' pág. 1: 100 resultados (total 664)
+  busca 'suprimentos de informatica' pág. 1: 56 resultados (total 56)
+  busca 'suplemento' pág. 1: 100 resultados (total 318)
+  busca 'suplemento' pág. 2: 100 resultados (total 318)
+  busca 'suplementos' pág. 1: 100 resultados (total 318)
+  busca 'suplementos' pág. 2: 100 resultados (total 318)
+  busca 'suplemento veterinario' pág. 1: 24 resultados (total 24)
+  busca 'suplemento para caes' pág. 1: 10 resultados (total 10)
+  busca 'suplemento para gatos' pág. 1: 9 resultados (total 9)
+  busca 'suplemento vitaminico' pág. 1: 100 resultados (total 143)
+  busca 'suplemento vitaminico' pág. 2: 43 resultados (total 143)
+  busca 'polivitaminico' pág. 1: 67 resultados (total 67)
+  busca 'vitaminas' pág. 1: 100 resultados (total 1053)
+  busca 'vitaminas' pág. 2: 100 resultados (total 1053)
+  busca 'probiotico' pág. 1: 63 resultados (total 63)
+  busca 'uso veterinario' pág. 1: 97 resultados (total 97)
+  busca 'produtos veterinarios' pág. 1: 51 resultados (total 51)
+  busca 'insumos veterinarios' pág. 1: 42 resultados (total 42)
+  busca 'materiais veterinarios' pág. 1: 84 resultados (total 84)
+  busca 'equipamentos veterinarios' pág. 1: 75 resultados (total 75)
+  busca 'clinica veterinaria' pág. 1: 100 resultados (total 153)
+  busca 'castracao' pág. 1: 100 resultados (total 148)
+  busca 'castracao' pág. 2: 48 resultados (total 148)
+  busca 'vacinas' pág. 1: 100 resultados (total 283)
+  busca 'vacinas' pág. 2: 100 resultados (total 283)
+  busca 'vacinas' pág. 3: 83 resultados (total 283)
+  busca 'antiparasitario' pág. 1: 14 resultados (total 14)
+  busca 'cinotecnia' pág. 1: 1 resultados (total 1)
+  busca 'canil da policia militar' pág. 1: 1 resultados (total 1)
+  busca 'racao para animais' pág. 1: 32 resultados (total 32)
+  busca 'gatil' pág. 1: 6 resultados (total 6)
+  busca 'gatoeira' pág. 1: 3 resultados (total 3)
+  busca 'transportadora' pág. 1: 100 resultados (total 4490)
+  busca 'arranhador' pág. 1: 8 resultados (total 8)
+  busca 'tosa' pág. 1: 34 resultados (total 34)
+  busca 'ivermectina' pág. 1: 100 resultados (total 118)
+  busca 'ivermectina' pág. 2: 18 resultados (total 118)
+  busca 'zoologico' pág. 1: 12 resultados (total 12)
+  busca 'fauna' pág. 1: 15 resultados (total 15)
+  busca 'animais silvestres' pág. 1: 18 resultados (total 18)
+Buscador: 5787 licitações achadas; 5668 descartadas já no buscador (sem produto de interesse: 4464, descartado (leilão/credenciamento): 723, registro de preços: 385, fora dos estados: 71, fora do raio: 11, animais de produção: 7, esfera fora: 7).
+Abrindo 119 licitações (4 ao mesmo tempo)...
+  50/119
+  100/119
+BLL: 12 processos lidos, 0 novos que não estavam no PNCP.
+Lendo itens e editais de 99 licitações (4 ao mesmo tempo)...
+  1/99 Lucélia/SP                   AVALIAR
+  11/99 Curitiba/PR                  AVALIAR
+  15/99 Campinas/SP                  AVALIAR
+  21/99 Santo André/SP               AVALIAR
+  23/99 Descalvado/SP                AVALIAR
+  24/99 Rio das Ostras/RJ            AVALIAR
+  32/99 Parapuã/SP                   AVALIAR
+  50/99 Renascença/PR                AVALIAR
+  51/99 Guanhães/MG                  COMPENSA
+  52/99 São Paulo/SP                 AVALIAR
+  53/99 Matos Costa/SC               AVALIAR
+  54/99 Presidente Castelo Branco/PR AVALIAR
+  55/99 Lorena/SP                    AVALIAR
+  56/99 Miradouro/MG                 AVALIAR
+  57/99 Guarulhos/SP                 AVALIAR
+  58/99 São Paulo/SP                 NÃO COMPENSA
+  59/99 São Paulo/SP                 AVALIAR
+  60/99 Diadema/SP                   NÃO COMPENSA
+  62/99 Pratânia/SP                  NÃO COMPENSA
+  63/99 São Sebastião da Grama/SP    AVALIAR
+  64/99 Ubarana/SP                   AVALIAR
+  65/99 Fazenda Rio Grande/PR        AVALIAR
+  69/99 Belo Horizonte/MG            AVALIAR
+  74/99 Goiânia/GO                   AVALIAR
+  75/99 Perdizes/MG                  AVALIAR
+  80/99 Alto Piquiri/PR              AVALIAR
+  84/99 Resende/RJ                   AVALIAR
+  89/99 Itamarandiba/MG              AVALIAR
+  90/99 Tarumã/SP                    COMPENSA
+  92/99 Bela Vista do Toldo/SC       AVALIAR
+  97/99 Laranjal Paulista/SP         AVALIAR
+  98/99 São Paulo/SP                 AVALIAR
+  99/99 Rio de Janeiro/RJ            AVALIAR
+
+119 licitações abertas lidas -> 85 de produtos pet/escritório (33 novas).
+Descartes: ok: 95, serviço (não é compra): 17, registro de preços: 15, BLL ok: 12, sem produto de interesse: 6
+  [ 88] COMPENSA      Cravinhos/SP                      R$ 9.968,02  Aquisição de tecido tensionato, materiais de papelaria e ser
+  [ 83] COMPENSA      Araçatuba/SP                     R$ 21.760,00  Aquisição de Materiais de Expediente: 1000 (um) mil Resmas c
+  [ 73] COMPENSA      São Bernardino/SC                R$ 45.240,00  O OBJETO DA PRESENTE LICITAÇÃO CONSISTE NA CONTRATAÇÃO DE EM
+  [ 65] COMPENSA      Atibaia/SP                        R$ 2.160,44  DISPENSABILIDADE 107/2026 - AQUISIÇÃO DE MATERIAIS DE ESCRIT
+  [ 54] COMPENSA      Guanhães/MG                     não informado  Aquisição de material de escritório, cantina, recarga de gás
+  [ 54] COMPENSA      Itamarandiba/MG                 não informado  CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) NA PRESTAÇÃO DE S
+  [ 90] AVALIAR       São José do Rio Preto/SP         R$ 81.396,98  AQUISIÇÃO DE MATERIAIS DE ESCRITÓRIO E SUPRIMENTOS DE INFORM
+  [ 88] AVALIAR       Campestre/MG                     R$ 10.518,75  Aquisição de doses de 1 mL de vacina múltipla canina, de no 
+  [ 83] AVALIAR       Paulínia/SP                      R$ 21.136,91  Aquisição de materiais, vacinas e medicamentos veterinários 
+  [ 83] AVALIAR       Iguatama/MG                      R$ 27.960,00  [LICITANET] - CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE KIT M
