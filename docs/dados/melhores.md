@@ -1,17 +1,17 @@
-Busca de **17/12/2026 07:41** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
+Busca de **18/12/2026 07:38** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
 
-59 licitações abertas lidas → **47 de produtos nossos** (8 novas).
+58 licitações abertas lidas → **42 de produtos nossos** (4 novas).
 
-## 🏆 As 12 melhores para participar
+## 🏆 As 13 melhores para participar
 
-### 1. Terra Roxa/SP · Escritório · nota 95 · ✅ Compensa · 🆕
+### 1. Terra Roxa/SP · Escritório · nota 95 · ✅ Compensa
 **AQUISIÇÃO DE MATERIAIS ESCOLARES DESTINADOS À COMPOSIÇÃO DOS KITS ESCOLARES PARA ATENDIMENTO DOS ALUNOS DA REDE MUNICIPAL DE ENSINO DE TERRA ROXA/SP, PARA O ANO LETIVO DE 2027, CONFORME SOLICITAÇÃO DE COMPRA E TERMO DE R**
 - MUNICIPIO DE TERRA ROXA (Municipal) · Dispensa 012/2026 · plataforma: **BLL Compras**
 - Valor estimado: R$ 59.134,05 · 45 km · encerra **28/12/2026 08:59**
 - Itens: 022.001.307 - CADERNO 10 MATERIAS CAPA DURACaderno universit (882 UNIDADE); 001.027.026 - CADERNO BROCHURAO GRANDE 96 FOLHASCADERNO BROC (1.140 UNIDADE); CADERNO DE DESENHO ESPIRAL CAPA DURACADERNO DE DESENHO ESPIR (856 UNIDADE); 022.001.299 - PAPEL SULFITE A4 C/100PAPEL SULFITE A4 C/100 - (777 PECA)
 - [PNCP](https://pncp.gov.br/app/editais/45709896000110/2026/61) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/45709896000110/compras/2026/61/arquivos/1) · [plataforma da disputa](https://bllcompras.com/Process/ProcessView?param1=[gkz]tV8xNrifNXvBYW/_ocXgZ5I9/6P5thUGX_rr74AgW/1XEX6IOzuRo9Dhrh8M7uKQ8psgukQOMlM80IZ8evTmwvK7OsZqjN9g8O8Rd76Etv4=)
 
-### 2. Piraju/SP · Pet · nota 88 · ✅ Compensa · 🆕
+### 2. Piraju/SP · Pet · nota 88 · ✅ Compensa
 **AQUISICAO DE MICROCHIPS PARA IDENTIFICACAO DE ANIMAIS REFERENTE A EPI 15/2025. VEREADORA J.V.**
 - MUNICIPIO DE PIRAJU (Municipal) · Dispensa 4491/2026 · plataforma: **pncpmap.jelastic.saveincloud.net**
 - Valor estimado: R$ 30.846,76 · 382 km · encerra **21/12/2026 23:59**
@@ -65,7 +65,7 @@ Busca de **17/12/2026 07:41** · PNCP · compras **municipais e estaduais** de p
 - ⚠️ Valor pequeno (R$ 8.345,92) para entregar a 658 km: o frete come a margem. · ⚠️ Entrega parcelada conforme a demanda: várias viagens de 658 km ao longo do contrato. · ⚠️ Exige atestado de capacidade técnica (fornecimento anterior de produto parecido); a empresa ainda não tem.
 - [PNCP](https://pncp.gov.br/app/editais/02931505000103/2026/15) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/02931505000103/compras/2026/15/arquivos/1) · [plataforma da disputa](https://camarapalestinadegoias.megasofttransparencia.com.br/contratos-convenios-e-licitacoes/dispensas-inexigibilidades?codigoDaLicitacao=161)
 
-### 9. Inajá/PR · Escritório · nota 82 · ⚠️ Avaliar · 🆕
+### 9. Inajá/PR · Escritório · nota 82 · ⚠️ Avaliar
 **[LICITANET] - Contratação de empresa especializada para o fornecimento de materiais escolares personalizados e comuns para posterior montagem de kits para alunos, professores e servidores do departamento, destinados à es**
 - MUNICIPIO DE INAJA (Municipal) · Dispensa 021/2026 · plataforma: **Licitanet**
 - Valor estimado: R$ 58.676,75 (pet: R$ 57.015,85) · 560 km · encerra **22/12/2026 08:00**
@@ -81,15 +81,22 @@ Busca de **17/12/2026 07:41** · PNCP · compras **municipais e estaduais** de p
 - ⚠️ Valor pequeno (R$ 15.959,47) para entregar a 597 km: o frete come a margem. · ⚠️ Exige atestado de capacidade técnica (fornecimento anterior de produto parecido); a empresa ainda não tem. · ⚠️ Pede licença sanitária / autorização de funcionamento que a empresa não tem (pode valer só para parte dos itens).
 - [PNCP](https://pncp.gov.br/app/editais/20207783000196/2026/61) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/20207783000196/compras/2026/61/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92775506000082026)
 
-### 11. Goiânia/GO · Escritório · nota 82 · ⚠️ Avaliar · 🆕
-**Aquisição de material de expediente e correlatos, conforme especificações e quantitativos detalhados.**
-- ESTADO DE GOIAS (Estadual) · Dispensa 121724/2026 · plataforma: **não informada**
-- Valor estimado: R$ 16.665,56 · 545 km · encerra **12/01/2027 08:00**
-- Itens: Papel, contact, transparente, medindo aproximadamente 10 x 4 (24 UNIDADE); Fitas, adesiva larga, medindo aproximadamente 48 mm x 45 m. (200 ROLO); Fitas, crepe, mono face, com medidas aproximadas de 50 mm x  (100 UNIDADE); Fitas, adesiva larga, medindo aproximadamente 48 mm x 45 m. (150 ROLO)
-- ⚠️ Valor pequeno (R$ 16.665,56) para entregar a 545 km: o frete come a margem. · ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação.
-- [PNCP](https://pncp.gov.br/app/editais/01409580000138/2026/1902) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/01409580000138/compras/2026/1902/arquivos/10)
+### 11. Vassouras/RJ · Escritório · nota 82 · ⚠️ Avaliar · 🆕
+**Aquisição de papel A4 branco, formato 210 × 297 mm, gramatura 75 g/m², em resmas de 500 folhas, para atendimento das necessidades administrativas e socioassistenciais da Secretaria Municipal de Assistência Social.**
+- FUNDO MUNICIPAL DE SAUDE (Municipal) · Dispensa 5/2026 · plataforma: **Compras.gov.br**
+- Valor estimado: R$ 58.700,00 · 684 km · encerra **22/12/2026 12:00**
+- Itens: Papel Para Impressão Formatado tipo: sulfite/apergaminhado/o (2.000 Embalagem 500 FL)
+- ⚠️ Entrega parcelada conforme a demanda: várias viagens de 684 km ao longo do contrato. · ⚠️ Exige atestado de capacidade técnica (fornecimento anterior de produto parecido); a empresa ainda não tem.
+- [PNCP](https://pncp.gov.br/app/editais/11216262000104/2026/21) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/11216262000104/compras/2026/21/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92772706000052026)
 
-### 12. Curitiba/PR · Pet · nota 60 · ⚠️ Avaliar
+### 12. Osasco/SP · Pet · nota 68 · ✅ Compensa
+**Aquisição de Medicamentos Controlados (FLUCONAZOL, HIDRALAZINA, IVERMECTINA, etc).**
+- SECRETARIA DE ESTADO DA SAUDE (Estadual) · Pregão - Eletrônico 176/2026 · plataforma: **Compras.gov.br**
+- Valor estimado: não informado · 473 km · encerra **30/12/2026 14:30**
+- Itens: Fluconazol dosagem: 100 (250 Cápsula); Hidralazina dosagem: 25 (18.000 Comprimido); Ivermectina concentração: 6 (200 Comprimido); Levofloxacino dosagem: 500 (200 Comprimido)
+- [PNCP](https://pncp.gov.br/app/editais/46374500000194/2026/10380) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46374500000194/compras/2026/10380/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09016705001762026)
+
+### 13. Curitiba/PR · Pet · nota 60 · ⚠️ Avaliar
 **AQUISIÇÃO DE VACINAS E MEDICAMENTOS PARA O DEPARTAMENTO DE PESQUISA E CONSERVAÇÃO DA FAUNA - MAPCF.**
 - MUNICIPIO DE CURITIBA (Municipal) · Pregão - Eletrônico 216/2026 · plataforma: **e-compras.curitiba.pr.gov.br**
 - Valor estimado: R$ 749.999,74 · 682 km · encerra **18/01/2027 08:50**
@@ -99,6 +106,6 @@ Busca de **17/12/2026 07:41** · PNCP · compras **municipais e estaduais** de p
 
 ## Onde as disputas acontecem
 
-Compras.gov.br: 13 · BLL Compras: 7 · não informada: 6 · BNC: 4 · Licitanet: 3 · Outra (Licita…): 3 · Compras MG: 3 · Portal de Compras Públicas: 2 · Licitar Digital: 2 · pncpmap.jelastic.saveincloud.net: 1 · compras.campogrande.ms.gov.br: 1 · compras.empro.com.br: 1 · e-compras.curitiba.pr.gov.br: 1
+Compras.gov.br: 13 · não informada: 6 · BLL Compras: 5 · BNC: 4 · Licitanet: 3 · Licitar Digital: 2 · Outra (Licita…): 2 · Portal de Compras Públicas: 2 · pncpmap.jelastic.saveincloud.net: 1 · compras.campogrande.ms.gov.br: 1 · compras.empro.com.br: 1 · Compras MG: 1 · e-compras.curitiba.pr.gov.br: 1
 
 _Triagem automática: confira sempre o edital antes de participar._
