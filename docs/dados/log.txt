@@ -1,122 +1,252 @@
 Radar de licitações pet e escritório - compras municipais e estaduais
 Consultando o buscador do PNCP pelas palavras pet e de escritório...
-   campos do buscador: amparo_legal_id, amparo_legal_nome, ano, aplicabilidade_margem_preferencia, aplicabilidade_margem_preferencia_adicional, aplicabilidade_margem_preferencia_normal, cancelado, chave_nfe, codigo_ibge, createdAt, criterio_julgamento_id, criterio_julgamento_nome, data_assinatura, data_atualizacao_pncp, data_fim_recebimento_propostas, data_fim_vigencia, data_inicio_recebimento_propostas, data_inicio_vigencia, data_publicacao_pncp, description, doc_type, document_type, esfera_id, esfera_nome, exigencia_conteudo_nacional, fonte_orcamentaria_id, fonte_orcamentaria_nome, fornecedor_id, fornecedor_ni, fornecedor_nome, fornecedor_subcontratado_id, fornecedor_subcontratado_ni, fornecedor_subcontratado_nome, fornecedor_subcontratado_tipo_pessoa, fornecedor_tipo_pessoa, id, incentivo_produtivo_basico, index, indicador_orcamento_sigiloso, informacao_complementar, item_url, link_processo_eletronico, link_sistema_origem, modalidade_licitacao_id, modalidade_licitacao_nome, modo_disputa_id, modo_disputa_nome, municipio_id, municipio_nome, normativo_base_id, normativo_base_nome, numero, numero_contratacao, numero_contrato_empenho, numero_controle_pncp, numero_sequencial, numero_sequencial_compra_ata, orgao_cnpj, orgao_id, orgao_nome, orgao_subrogado_cnpj, orgao_subrogado_id, orgao_subrogado_nome, permite_adesao, poder_id, poder_nome, possui_emenda_parlamentar, possui_nfe, prazo_manifestacao_interesse, site_url, situacao_id, situacao_nome, srp, tem_ata_registro_preco, tem_contrato_empenho, tem_nfe_contrato, tem_resultado, tipo_contrato_id, tipo_contrato_nome, tipo_id, tipo_item_irp, tipo_margem_preferencia, tipo_margem_preferencia_id, tipo_margem_preferencia_nome, tipo_nome, title, uf, unidade_codigo, unidade_id, unidade_nome, unidade_subrogada_codigo, unidade_subrogada_id, unidade_subrogada_municipio_id, unidade_subrogada_municipio_nome, unidade_subrogada_nome, unidade_subrogada_uf, usuario_id, usuario_nome, valor_global, valor_total_estimado, valor_total_homologado
-  busca 'racao' pág. 1: 76 resultados (total 76)
-  busca 'caes' pág. 1: 100 resultados (total 235)
-  busca 'caes' pág. 2: 100 resultados (total 235)
-  busca 'caes' pág. 3: 35 resultados (total 235)
-  busca 'felinos' pág. 1: 100 resultados (total 129)
-  busca 'felinos' pág. 2: 29 resultados (total 129)
-  busca 'coleira' pág. 1: 10 resultados (total 10)
-  busca 'coleiras' pág. 1: 10 resultados (total 10)
-  busca 'canil' pág. 1: 37 resultados (total 37)
-  busca 'zoonoses' pág. 1: 44 resultados (total 44)
-  busca 'veterinaria' pág. 1: 100 resultados (total 249)
-  busca 'animais' pág. 1: 100 resultados (total 603)
-  busca 'bem estar animal' pág. 1: 100 resultados (total 151)
-  busca 'protecao animal' pág. 1: 100 resultados (total 133)
-  busca 'areia higienica' pág. 1: 100 resultados (total 328)
-  busca 'areia higienica' pág. 2: 100 resultados (total 328)
-  busca 'tapete higienico' pág. 1: 87 resultados (total 87)
-  busca 'antipulgas' pág. 1: 4 resultados (total 4)
-  busca 'vermifugo' pág. 1: 18 resultados (total 18)
-  busca 'vacina antirrabica' pág. 1: 27 resultados (total 27)
-  busca 'caixa de transporte' pág. 1: 100 resultados (total 1049)
-  busca 'petiscos' pág. 1: 9 resultados (total 9)
-  busca 'papel sulfite' pág. 1: 100 resultados (total 194)
-  busca 'cachorros' pág. 1: 100 resultados (total 315)
-  busca 'cao' pág. 1: 100 resultados (total 126)
-  busca 'cadela' pág. 1: 21 resultados (total 21)
-  busca 'animais de estimacao' pág. 1: 24 resultados (total 24)
-  busca 'abrigo de animais' pág. 1: 27 resultados (total 27)
-  busca 'canil municipal' pág. 1: 28 resultados (total 28)
-  busca 'racao canina' pág. 1: 8 resultados (total 8)
-  busca 'racao felina' pág. 1: 4 resultados (total 4)
-  busca 'areia para gatos' pág. 1: 53 resultados (total 53)
-  busca 'medicamentos veterinarios' pág. 1: 100 resultados (total 241)
-  busca 'materiais de escritorio' pág. 1: 100 resultados (total 282)
-  busca 'materiais de expediente' pág. 1: 100 resultados (total 148)
-  busca 'material de papelaria' pág. 1: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 2: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 3: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 4: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 5: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 6: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 7: 100 resultados (total 1246)
-  busca 'material de papelaria' pág. 8: 100 resultados (total 1246)
-  busca 'canetas' pág. 1: 100 resultados (total 646)
-  busca 'canetas' pág. 2: 100 resultados (total 646)
-  busca 'canetas' pág. 3: 100 resultados (total 647)
-  busca 'canetas' pág. 4: 100 resultados (total 647)
-  busca 'grampeador' pág. 1: 100 resultados (total 194)
-  busca 'grampeador' pág. 2: 94 resultados (total 194)
-  busca 'suprimentos de informatica' pág. 1: 44 resultados (total 44)
-  busca 'suplemento' pág. 1: 100 resultados (total 292)
-  busca 'suplemento veterinario' pág. 1: 19 resultados (total 19)
-  busca 'suplemento para caes' pág. 1: 8 resultados (total 8)
-  busca 'vitaminas' pág. 1: 100 resultados (total 919)
-  busca 'vitaminas' pág. 2: 100 resultados (total 919)
-  busca 'uso veterinario' pág. 1: 79 resultados (total 79)
-  busca 'insumos veterinarios' pág. 1: 31 resultados (total 31)
-  busca 'material veterinario' pág. 1: 57 resultados (total 57)
-  busca 'materiais veterinarios' pág. 1: 71 resultados (total 71)
-  busca 'equipamento veterinario' pág. 1: 65 resultados (total 65)
-  busca 'equipamentos veterinarios' pág. 1: 65 resultados (total 65)
-  busca 'hospital veterinario' pág. 1: 59 resultados (total 59)
-  busca 'clinica veterinaria' pág. 1: 100 resultados (total 143)
-  busca 'clinica veterinaria' pág. 2: 43 resultados (total 143)
-  busca 'castracao' pág. 1: 100 resultados (total 141)
-  busca 'material cirurgico veterinario' pág. 1: 33 resultados (total 33)
-  busca 'vacinas' pág. 1: 100 resultados (total 231)
-  busca 'vacinas' pág. 2: 100 resultados (total 231)
-  busca 'vacinas' pág. 3: 31 resultados (total 231)
-  busca 'antiparasitario' pág. 1: 11 resultados (total 11)
-  busca 'carrapaticida' pág. 1: 3 resultados (total 3)
-  busca 'coleira antiparasitaria' pág. 1: 2 resultados (total 2)
-  busca 'racao para animais' pág. 1: 18 resultados (total 18)
-  busca 'gatoeira' pág. 1: 1 resultados (total 1)
-  busca 'casinha' pág. 1: 51 resultados (total 51)
-  busca 'bebedouro' pág. 1: 100 resultados (total 325)
-  busca 'bebedouro' pág. 2: 100 resultados (total 325)
-  busca 'bebedouro' pág. 3: 100 resultados (total 325)
-  busca 'bebedouro' pág. 4: 25 resultados (total 325)
-  busca 'brinquedo para caes' pág. 1: 2 resultados (total 2)
-  busca 'shampoo' pág. 1: 100 resultados (total 149)
-  busca 'shampoo' pág. 2: 49 resultados (total 149)
-  busca 'tosa' pág. 1: 35 resultados (total 35)
-  busca 'ivermectina' pág. 1: 92 resultados (total 92)
-  busca 'meloxicam' pág. 1: 62 resultados (total 62)
-  busca 'fauna' pág. 1: 13 resultados (total 13)
-Buscador: 2726 licitações achadas; 2668 descartadas já no buscador (sem produto de interesse: 1996, descartado (leilão/credenciamento): 393, registro de preços: 225, fora dos estados: 36, animais de produção: 7, esfera fora: 7, fora do raio: 4).
-Abrindo 58 licitações (4 ao mesmo tempo)...
-  50/58
+   o buscador do PNCP não respondeu
+Varredura completa do PNCP (lenta)...
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/6 pág. 1
+  SP | Pregão eletrônico    | página 1/1
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/7 pág. 1
+  SP | Pregão presencial    | página 1/1
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/8 pág. 1
+  SP | Dispensa             | página 1/1
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/6 pág. 1
+  MG | Pregão eletrônico    | página 1/1
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/7 pág. 1
+  MG | Pregão presencial    | página 1/1
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/8 pág. 1
+  MG | Dispensa             | página 1/1
+   aviso: PR/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: PR/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: PR/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: PR/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: PR/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: PR/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de PR/6 pág. 1
+  PR | Pregão eletrônico    | página 1/1
+   aviso: PR/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: PR/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: PR/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: PR/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: PR/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: PR/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de PR/7 pág. 1
+  PR | Pregão presencial    | página 1/1
+   aviso: PR/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: PR/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: PR/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: PR/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: PR/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: PR/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de PR/8 pág. 1
+  PR | Dispensa             | página 1/1
+   aviso: GO/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: GO/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: GO/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: GO/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: GO/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: GO/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de GO/6 pág. 1
+  GO | Pregão eletrônico    | página 1/1
+   aviso: GO/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: GO/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: GO/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: GO/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: GO/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: GO/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de GO/7 pág. 1
+  GO | Pregão presencial    | página 1/1
+   aviso: GO/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: GO/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: GO/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: GO/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: GO/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: GO/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de GO/8 pág. 1
+  GO | Dispensa             | página 1/1
+   aviso: SC/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SC/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SC/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SC/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SC/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SC/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SC/6 pág. 1
+  SC | Pregão eletrônico    | página 1/1
+   aviso: SC/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SC/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SC/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SC/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SC/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SC/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SC/7 pág. 1
+  SC | Pregão presencial    | página 1/1
+   aviso: SC/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SC/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SC/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SC/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SC/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SC/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SC/8 pág. 1
+  SC | Dispensa             | página 1/1
+   aviso: RJ/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: RJ/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: RJ/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: RJ/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: RJ/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: RJ/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de RJ/6 pág. 1
+  RJ | Pregão eletrônico    | página 1/1
+   aviso: RJ/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: RJ/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: RJ/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: RJ/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: RJ/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: RJ/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de RJ/7 pág. 1
+  RJ | Pregão presencial    | página 1/1
+   aviso: RJ/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: RJ/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: RJ/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: RJ/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: RJ/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: RJ/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de RJ/8 pág. 1
+  RJ | Dispensa             | página 1/1
+   aviso: MS/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MS/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MS/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MS/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MS/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MS/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MS/6 pág. 1
+  MS | Pregão eletrônico    | página 1/1
+   aviso: MS/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MS/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MS/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MS/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MS/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MS/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MS/7 pág. 1
+  MS | Pregão presencial    | página 1/1
+   aviso: MS/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MS/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MS/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MS/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MS/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MS/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MS/8 pág. 1
+  MS | Dispensa             | página 1/1
+   aviso: ES/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: ES/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: ES/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: ES/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: ES/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: ES/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de ES/6 pág. 1
+  ES | Pregão eletrônico    | página 1/1
+   aviso: ES/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: ES/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: ES/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: ES/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: ES/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: ES/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de ES/7 pág. 1
+  ES | Pregão presencial    | página 1/1
+   aviso: ES/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: ES/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: ES/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: ES/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: ES/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: ES/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de ES/8 pág. 1
+  ES | Dispensa             | página 1/1
+   aviso: MT/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MT/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MT/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MT/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MT/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MT/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MT/6 pág. 1
+  MT | Pregão eletrônico    | página 1/1
+   aviso: MT/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MT/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MT/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MT/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MT/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MT/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MT/7 pág. 1
+  MT | Pregão presencial    | página 1/1
+   aviso: MT/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MT/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MT/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MT/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MT/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MT/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MT/8 pág. 1
+  MT | Dispensa             | página 1/1
+   aviso: DF/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: DF/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: DF/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: DF/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: DF/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: DF/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de DF/6 pág. 1
+  DF | Pregão eletrônico    | página 1/1
+   aviso: DF/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: DF/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: DF/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: DF/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: DF/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: DF/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de DF/7 pág. 1
+  DF | Pregão presencial    | página 1/1
+   aviso: DF/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: DF/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: DF/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: DF/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: DF/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: DF/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de DF/8 pág. 1
+  DF | Dispensa             | página 1/1
 BLL: 12 processos lidos, 0 novos que não estavam no PNCP.
-Lendo itens e editais de 47 licitações (4 ao mesmo tempo)...
-  7/47 Rio das Ostras/RJ            AVALIAR
-  14/47 Vassouras/RJ                 AVALIAR
-  22/47 Lucélia/SP                   AVALIAR
-  26/47 Campinas/SP                  AVALIAR
-  31/47 São Paulo/SP                 AVALIAR
-  32/47 Bauru/SP                     NÃO COMPENSA
-  34/47 Taubaté/SP                   AVALIAR
-  35/47 Januária/MG                  AVALIAR
-  36/47 São Paulo/SP                 AVALIAR
-  37/47 Lagoa Formosa/MG             AVALIAR
-  38/47 Rio de Janeiro/RJ            AVALIAR
-  40/47 Carmo de Minas/MG            COMPENSA
-  45/47 Parapuã/SP                   AVALIAR
-  46/47 Jaú/SP                       NÃO COMPENSA
-  47/47 Osasco/SP                    COMPENSA
+Lendo itens e editais de 3 licitações (4 ao mesmo tempo)...
 
-58 licitações abertas lidas -> 42 de produtos pet/escritório (9 novas).
-Descartes: ok: 43, BLL ok: 12, serviço (não é compra): 11, registro de preços: 6, sem produto de interesse: 3
-  [ 95] COMPENSA      Terra Roxa/SP                    R$ 59.134,05  AQUISIÇÃO DE MATERIAIS ESCOLARES DESTINADOS À COMPOSIÇÃO DOS
-  [ 88] COMPENSA      Piraju/SP                        R$ 30.846,76  AQUISICAO DE MICROCHIPS PARA IDENTIFICACAO DE ANIMAIS REFERE
-  [ 73] COMPENSA      Campo Grande/MS                  R$ 63.744,00  Aquisição de vacinas para a Unidade de Bem-Estar Animal - UB
-  [ 73] COMPENSA      Franco da Rocha/SP              não informado  Aquisição de materiais de escritório (Caderno de Protocolo e
-  [ 68] COMPENSA      Franco da Rocha/SP              não informado  Aquisição de materiais de escritório (grampo para grampeador
-  [ 68] COMPENSA      Osasco/SP                       não informado  Aquisição de Medicamentos Controlados (FLUCONAZOL, HIDRALAZI
-  [ 63] COMPENSA      Araquari/SC                     R$ 110.000,00  Contratação de empresa especializada para prestação, sob dem
-  [ 55] COMPENSA      Carmo de Minas/MG                   R$ 500,00  Aquisição de refis para o filtro do bebedouro do Centro Admi
-  [ 90] AVALIAR       São José do Rio Preto/SP         R$ 81.396,98  AQUISIÇÃO DE MATERIAIS DE ESCRITÓRIO E SUPRIMENTOS DE INFORM
-  [ 83] AVALIAR       Piracicaba/SP                    R$ 16.067,87  Fornecimento parcelado de medicamentos veterinários e materi
+0 licitações abertas lidas -> 3 de produtos pet/escritório (0 novas).
+Descartes: BLL ok: 12
+  [ 83] AVALIAR       Itobi/SP                         R$ 71.675,09  AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E PEDAGÓGICO PARA ATEND
+  [ 68] AVALIAR       Parapuã/SP                      R$ 150.339,47  Contratação de empresa especializada para o fornecimento ime
+  [ 60] AVALIAR       Rosário do Ivaí/PR              R$ 654.195,16  AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE, PAPELARIA, DECORAÇÃO, 
