@@ -249,4 +249,4 @@ Lendo itens e editais de 3 licitações (4 ao mesmo tempo)...
 Descartes: BLL ok: 12
   [ 83] AVALIAR       Itobi/SP                         R$ 71.675,09  AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E PEDAGÓGICO PARA ATEND
   [ 68] AVALIAR       Parapuã/SP                      R$ 150.339,47  Contratação de empresa especializada para o fornecimento ime
-  [ 60] AVALIAR       Rosário do Ivaí/PR              R$ 654.195,16  AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE, PAPELARIA, DECORAÇÃO, 
+  [ 55] AVALIAR       Rosário do Ivaí/PR              R$ 654.195,16  AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE, PAPELARIA, DECORAÇÃO, 
