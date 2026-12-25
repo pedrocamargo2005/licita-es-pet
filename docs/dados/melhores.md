@@ -1,8 +1,8 @@
-Busca de **24/12/2026 07:55** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
+Busca de **25/12/2026 07:45** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
 
-68 licitações abertas lidas → **44 de produtos nossos** (12 novas).
+73 licitações abertas lidas → **46 de produtos nossos** (2 novas).
 
-## 🏆 As 14 melhores para participar
+## 🏆 As 15 melhores para participar
 
 ### 1. Ribeirão Preto/SP · Escritório · nota 95 · ✅ Compensa
 **Contratação de serviços especializados (locação de ambulância Tipo B com equipe e instalação elétrica temporária com fornecimento de materiais complementares e emissão de ART) e aquisição de bens comuns (camisetas de ide**
@@ -25,7 +25,14 @@ Busca de **24/12/2026 07:55** · PNCP · compras **municipais e estaduais** de p
 - Itens: SAROLANER CP 40MG (8 CAIXA); SAROLANER CP 80MG (5 CAIXA); SELAMECTINA 45MG (20 FRASCOS); SAROLANER CP 20MG (5 CAIXA)
 - [PNCP](https://pncp.gov.br/app/editais/46634598000171/2026/592) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46634598000171/compras/2026/592/arquivos/2)
 
-### 4. Uberaba/MG · Escritório · nota 95 · ⚠️ Avaliar · 🆕
+### 4. Cravinhos/SP · Escritório · nota 88 · ✅ Compensa
+**Aquisição de tecido tensionato, materiais de papelaria e serviços gráficos**
+- MUNICIPIO DE CRAVINHOS (Municipal) · Dispensa 94/2024 · plataforma: **não informada**
+- Valor estimado: R$ 9.968,02 (pet: R$ 6.410,52) · 154 km · encerra **25/07/2027 23:59**
+- Itens: MALHA TENSIONADA CORES DIVERSAS (450 Metro); PAPEL SULFITE A4 180GR BRANCO (15 Pacote); ENVELOPE TIPO SACO, PAPEL BRANCO 75 GRAMAS. DIMENSÕES: 162 X (4 Pacote)
+- [PNCP](https://pncp.gov.br/app/editais/45228319000107/2024/168) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/45228319000107/compras/2024/168/arquivos/2)
+
+### 5. Uberaba/MG · Escritório · nota 95 · ⚠️ Avaliar
 **A aquisição de papel sulfite A4, formato 210 mm x 297 mm, cor branca, gramatura mínima de 75 g/m² e característica de alta alvura, destina-se ao atendimento das demandas administrativas, pedagógicas e acadêmicas do Insti**
 - INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO TRIANGULO MINEIRO (Federal) · Dispensa 355/2026 · plataforma: **Compras.gov.br**
 - Valor estimado: R$ 19.992,00 · 139 km · encerra **29/12/2026 08:00**
@@ -33,35 +40,27 @@ Busca de **24/12/2026 07:55** · PNCP · compras **municipais e estaduais** de p
 - ⚠️ Exige atestado de capacidade técnica (fornecimento anterior de produto parecido); a empresa ainda não tem. · ⚠️ Pede licença sanitária / autorização de funcionamento que a empresa não tem (pode valer só para parte dos itens).
 - [PNCP](https://pncp.gov.br/app/editais/10695891000100/2026/145) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/10695891000100/compras/2026/145/arquivos/2) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15809906003552026)
 
-### 5. Belo Horizonte/MG · Pet · nota 82 · ✅ Compensa
+### 6. Belo Horizonte/MG · Pet · nota 82 · ✅ Compensa
 **Fornecimento, transporte, carga e descarga, entrega técnica e instalação de 1 (uma) fábrica compacta de ração animal farelada destinado ao atendimento do Assentamento Mãe das Conquistas no município de Buritis pertencent**
 - COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO (Federal) · Dispensa 32/2026 · plataforma: **Compras.gov.br**
 - Valor estimado: R$ 61.787,31 · 612 km · encerra **29/12/2026 08:00**
 - Itens: Equipamento Preparação Ração Animal aplicação: mistura de ra (1 Unidade)
 - [PNCP](https://pncp.gov.br/app/editais/00399857000126/2026/694) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/694/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19502406000322026)
 
-### 6. São Paulo/SP · Escritório · nota 82 · ✅ Compensa · 🆕
+### 7. São Paulo/SP · Escritório · nota 82 · ✅ Compensa
 **Aquisição de água mineral natural com gás, papel-toalha, açúcar refinado, chá mate, guardanapos de papel e café torrado e moído, destinados ao atendimento das demandas institucionais e administrativas do Escritório de Re**
 - MINISTERIO DAS RELACOES EXTERIORES (Federal) · Dispensa 42/2026 · plataforma: **Compras.gov.br**
 - Valor estimado: R$ 5.541,57 · 483 km · encerra **29/12/2026 08:00**
 - Itens: Café apresentação: torrado moído, intensidade: média, tipo:  (80 Pacote 500 G); Toalha De Papel material: 100% celulose virgem, tipo folha:  (50 Pacote 1000 FL); Água Mineral Natural tipo: com gás, material embalagem: plás (240 Garrafa 500 ML); Chá Alimentação tipo: mate, apresentação: saquinho com 1 gra (35 Caixa 15 UN)
 - [PNCP](https://pncp.gov.br/app/editais/00394536000139/2026/290) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/00394536000139/compras/2026/290/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=24003106000422026)
 
-### 7. São José do Rio Preto/SP · Escritório · nota 90 · ⚠️ Avaliar
+### 8. São José do Rio Preto/SP · Escritório · nota 90 · ⚠️ Avaliar
 **AQUISIÇÃO DE MATERIAIS DE ESCRITÓRIO E SUPRIMENTOS DE INFORMÁTICA DESTINADOS AO ATENDIMENTO DAS NECESSIDADES ADMINISTRATIVAS E OPERACIONAIS DO SEMAE**
 - SERVICO MUNICIPAL AUTONOMO DE AGUA E ESGOTO (Municipal) · Pregão - Eletrônico 3395/2026 · plataforma: **compras.empro.com.br**
 - Valor estimado: R$ 81.396,98 · 111 km · encerra **05/01/2027 08:30**
 - Itens: PAPEL A4 - 75GR (2.000 RESMA); TECLADO PARA COMPUTADOR USB (30 UNIDADE); FILTRO DE LINHA COM DPS CLASSE III (30 UNIDADE); CLAVICULÁRIO PARA 30 CHAVES (12 UNIDADE)
 - ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação.
 - [PNCP](https://pncp.gov.br/app/editais/04691691000178/2026/366) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/366/arquivos/1) · [plataforma da disputa](https://compras.empro.com.br/)
-
-### 8. Paranaíba/MS · Escritório · nota 88 · ⚠️ Avaliar · 🆕
-**Aquisição de 13 (treze) frigobares, 01 (uma) calculadora eletrônica de mesa com impressora e 03 (três) fragmentadoras de papel, destinados a atender às necessidades administrativas da Câmara Municipal de Paranaíba/MS**
-- CAMARA MUNICIPAL DE PARANAIBA (Municipal) · Dispensa 031/2026 · plataforma: **BLL Compras**
-- Valor estimado: R$ 24.742,04 · 363 km · encerra **04/01/2027 07:00**
-- Itens: FRIGOBAR (13 UN); FRAGMENTADORA DE PAPEL AUTOMATICA 150 FOLHAS 44 LITROS (3 UN); CALCULADORA ELETRÔNICA DE MESA COM IMPRESSORA INTEGRADA: (1 UN)
-- ⚠️ Exige atestado de capacidade técnica (fornecimento anterior de produto parecido); a empresa ainda não tem. · ⚠️ Pede licença sanitária / autorização de funcionamento que a empresa não tem (pode valer só para parte dos itens).
-- [PNCP](https://pncp.gov.br/app/editais/03629284000178/2026/52) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/03629284000178/compras/2026/52/arquivos/1) · [plataforma da disputa](https://bllcompras.com/Process/ProcessView?param1=[gkz]kOaCG8J6gbq4I5xCpJeDDhJt0Lwa9r6JTh/rr3mt9dibuJfyuDvALXrumam2KK6_8xdjZOehzFaMtKu_hnOgGCX9y3YYjCyZ5BfcQUs6XSw=)
 
 ### 9. Contagem/MG · Pet · nota 77 · ✅ Compensa
 **AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DO TIPO RAÇÃO PARA EQUÍDEOS, DESTINADA AO ATENDIMENTO DAS NECESSIDADES DE ALIMENTAÇÃO DO PLANTEL DE ANIMAIS SOB CUSTÓDIA DO CURRAL MUNICIPAL DE CONTAGEM.**
@@ -94,7 +93,14 @@ Busca de **24/12/2026 07:55** · PNCP · compras **municipais e estaduais** de p
 - ⚠️ Pede licença sanitária / autorização de funcionamento que a empresa não tem (pode valer só para parte dos itens).
 - [PNCP](https://pncp.gov.br/app/editais/46634333000173/2026/1301) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46634333000173/compras/2026/1301/arquivos/1)
 
-### 13. Santa Bárbara d'Oeste/SP · Pet · nota 74 · ⚠️ Avaliar · 🆕
+### 13. Osasco/SP · Pet · nota 68 · ✅ Compensa
+**Aquisição de Medicamentos Controlados (FLUCONAZOL, HIDRALAZINA, IVERMECTINA, etc).**
+- SECRETARIA DE ESTADO DA SAUDE (Estadual) · Pregão - Eletrônico 176/2026 · plataforma: **Compras.gov.br**
+- Valor estimado: não informado · 473 km · encerra **30/12/2026 14:30**
+- Itens: Fluconazol dosagem: 100 (250 Cápsula); Hidralazina dosagem: 25 (18.000 Comprimido); Ivermectina concentração: 6 (200 Comprimido); Levofloxacino dosagem: 500 (200 Comprimido)
+- [PNCP](https://pncp.gov.br/app/editais/46374500000194/2026/10380) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46374500000194/compras/2026/10380/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09016705001762026)
+
+### 14. Santa Bárbara d'Oeste/SP · Pet · nota 74 · ⚠️ Avaliar
 **Aquisição de leitor eletrônico de microchips e de microchips destinados à identificação individual de animais atendidos pelo Centro de Controle de Zoonoses.**
 - MUNICIPIO DE SANTA BARBARA D'OESTE (Municipal) · Pregão - Eletrônico 129/2026 · plataforma: **não informada**
 - Valor estimado: não informado · 340 km · encerra **14/01/2027 09:00**
@@ -102,7 +108,7 @@ Busca de **24/12/2026 07:55** · PNCP · compras **municipais e estaduais** de p
 - ⚠️ Pede licença sanitária / autorização de funcionamento que a empresa não tem (pode valer só para parte dos itens). · ⚠️ Índice LC exigido (2) acima do informado no perfil — confira o balanço.
 - [PNCP](https://pncp.gov.br/app/editais/46422408000152/2026/741) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46422408000152/compras/2026/741/arquivos/1)
 
-### 14. Divinópolis/MG · Pet · nota 70 · ⚠️ Avaliar
+### 15. Divinópolis/MG · Pet · nota 70 · ⚠️ Avaliar
 **Contratação de empresa especializada, com fornecimento de medicação, vacinas, exames, cirurgias, internações e consultas clínicas para os semoventes caninos da ROCCA da 7ª Cia PM Ind PE.**
 - POLICIA MILITAR DO ESTADO DE MINAS GERAIS (Estadual) · Dispensa 79/2026 · plataforma: **Compras MG**
 - Valor estimado: R$ 1.405,00 · 483 km · encerra **29/12/2026 08:30**
@@ -112,6 +118,6 @@ Busca de **24/12/2026 07:55** · PNCP · compras **municipais e estaduais** de p
 
 ## Onde as disputas acontecem
 
-Compras.gov.br: 14 · não informada: 10 · BLL Compras: 4 · Outra (Licita…): 4 · Licitanet: 3 · BNC: 3 · Licitar Digital: 2 · compras.empro.com.br: 1 · Portal de Compras Públicas: 1 · Compras MG: 1 · AMM Licita: 1
+Compras.gov.br: 17 · não informada: 12 · Outra (Licita…): 4 · Licitanet: 3 · BLL Compras: 2 · Licitar Digital: 2 · BNC: 2 · compras.empro.com.br: 1 · Portal de Compras Públicas: 1 · Compras MG: 1 · AMM Licita: 1
 
 _Triagem automática: confira sempre o edital antes de participar._
