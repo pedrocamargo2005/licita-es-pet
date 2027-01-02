@@ -1,6 +1,6 @@
-Busca de **01/01/2027 07:49** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
+Busca de **02/01/2027 07:28** · PNCP · compras **municipais e estaduais** de produtos **pet e de escritório** em SP, MG, PR, GO, SC, RJ, MS, ES, MT, DF a até **1000 km de Barretos**.
 
-42 licitações abertas lidas → **26 de produtos nossos** (0 novas).
+39 licitações abertas lidas → **25 de produtos nossos** (0 novas).
 
 ## 🏆 As 12 melhores para participar
 
@@ -26,21 +26,20 @@ Busca de **01/01/2027 07:49** · PNCP · compras **municipais e estaduais** de p
 - Itens: Ração peletizada para alimentação de equídeos adultos em cri (558 UNIDADE); Ração peletizada para alimentação de equídeos adultos em cri (186 UNIDADE)
 - [PNCP](https://pncp.gov.br/app/editais/18715508000131/2026/215) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/18715508000131/compras/2026/215/arquivos/1) · [plataforma da disputa](https://app2.licitardigital.com.br/pesquisa/121374)
 
-### 4. Jaú/SP · Escritório · nota 83 · ⚠️ Avaliar
-**AQUISIÇÃO DE MATERIAIS DE PAPELARIA E MATERIAIS DE APOIO ADMINISTRATIVO, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA EMEF DR. PÁDUA SALLES COM RECURSO DO TEMPO INTEGRAL**
-- MUNICIPIO DE JAHU (Municipal) · Pregão - Eletrônico 206/2026 · plataforma: **não informada**
-- Valor estimado: R$ 39.039,45 · 242 km · encerra **04/01/2027 08:29**
-- Itens: ASSENTO TIPO FUTON 110X50X10CM, CONFECCIONADO EM MATERIAL RE (20 UNIDADE); PLACA EVA COM BRILHO 40 X 60 CM DIVERSAS CORES (400 UNIDADE); TNT CORES SORTIDAS - ROLO 50 METROS X 1,4 METROS DE LARGURA (28 ROLO); ASSENTO TIPO FUTON 50X50X10CM, CONFECCIONADO EM MATERIAL RES (20 UNIDADE)
-- ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação.
-- [PNCP](https://pncp.gov.br/app/editais/46195079000154/2026/1248) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46195079000154/compras/2026/1248/arquivos/2)
-
-### 5. Itobi/SP · Escritório · nota 83 · ⚠️ Avaliar
+### 4. Itobi/SP · Escritório · nota 83 · ⚠️ Avaliar
 **AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E PEDAGÓGICO PARA ATENDER AS NECESSIDADES DO DEPARTAMENTO DA EDUCAÇÃO E ESCOLAS MUNICIPAIS**
-- MUNICIPIO DE ITOBI (Municipal) · Pregão - Eletrônico 28/2026 · plataforma: **BLL Compras**
+- MUNICIPIO DE ITOBI (Municipal) · Pregão Eletrônico (BLL) 28/2026 · plataforma: **BLL Compras**
 - Valor estimado: R$ 71.675,09 · 264 km · encerra **05/01/2027 08:00**
-- Itens: LAPIS DE COR COM 12 (800 CX); PINCEL HIDROCOR CANETINHA ESCOLAR ESTOJO COM 12 CORES (600 UN); TATAME EVA 1X1 30 MM -AZUL (70 UN); TINTA GUACHE 15 ML - 12 CORES (400 CX)
 - ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação.
-- [PNCP](https://pncp.gov.br/app/editais/45735461000140/2026/60) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/45735461000140/compras/2026/60/arquivos/1) · [plataforma da disputa](https://bllcompras.com/Process/ProcessView?param1=[gkz]gK7EfQ8QJhFGcwIi699KlwA2wX5ZNY9srJ7nOQnzOmTHcNr9aFDd5iAtwgETOSnrYSEcxtju1LCEP1a51MCjif4GxTg1ngdSwcnVjKXHT/4=)
+- [PNCP]() · [edital](https://lanceeletronico.blob.core.windows.net/processfiles/904215ad21564f9ca5dedbd29d2d7e5e.pdf) · [plataforma da disputa](https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5Dc8y_qOPGIIUA2mcxadji2VLghWSfg0to2bi4yhGInNaVW26SYU3JUt5u2qZOhrQzANFvpC0fkgcAJKpptoPvJLTP%2FfiNANSO9VtkwZiO330%3D)
+
+### 5. Juiz de Fora/MG · Escritório · nota 82 · ⚠️ Avaliar
+**Aquisição de materiais de expediente, apoio pedagógico e materiais de consumo associados, destinados ao atendimento das necessidades administrativas e acadêmicas do Instituto Federal de Educação, Ciência e Tecnologia do **
+- INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO SUDESTE DE MINAS GERAIS (Federal) · Dispensa 432/2026 · plataforma: **Compras.gov.br**
+- Valor estimado: R$ 11.375,44 · 698 km · encerra **05/01/2027 08:00**
+- Itens: Papel Não Clorado formato: a4, comprimento: 297, largura: 21 (300 Embalagem 500 FL); Papel Pautado largura: 210, comprimento: 297 A descrição com (50 Pacote 400 FL); Papel Cartolina material: celulose vegetal, gramatura: 140,  (4 Pacote 100 FL); Copo Descartável material: polipropileno, capacidade: 200, a (50 Pacote 100 UN)
+- ⚠️ Valor pequeno (R$ 11.375,44) para entregar a 698 km: o frete come a margem.
+- [PNCP](https://pncp.gov.br/app/editais/10723648000140/2026/178) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/10723648000140/compras/2026/178/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15812306004322026)
 
 ### 6. Pindamonhangaba/SP · Escritório · nota 82 · ⚠️ Avaliar
 **AQUISIÇÃO DE MATERIAIS PEDAGÓGICOS, BRINQUEDOS EDUCATIVOS E MATERIAIS DE EXPEDIENTE, EM CUMPRIMENTO AO PRÊMIO EXCELÊNCIA EDUCACIONAL E AO OBJETO DAS EMENDAS Nº 108, 119 E Nº 154, PARA ATENDER ÀS NECESSIDADES DA SECRETARI**
@@ -66,29 +65,29 @@ Busca de **01/01/2027 07:49** · PNCP · compras **municipais e estaduais** de p
 - ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação.
 - [PNCP](https://pncp.gov.br/app/editais/18296673000104/2026/97) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/18296673000104/compras/2026/97/arquivos/1) · [plataforma da disputa](https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Paineiras-2145/DE-42-2026-2026-533700)
 
-### 9. Rio de Janeiro/RJ · Escritório · nota 78 · ⚠️ Avaliar
-**Aquisição de materiais odontológicos de consumo: pontas de ultrassom CV Dentus e fibra ótica descartável para caneta laser MMOPTICS LD3, conforme TR 65/2026. Processo administrativo 64616.005385/2026-93.**
-- COMANDO DO EXERCITO (Federal) · Dispensa 25/2027 · plataforma: **Compras.gov.br**
-- Valor estimado: R$ 8.596,84 · 767 km · encerra **04/01/2027 08:00**
-- Itens: Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade); Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade); Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade); Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade)
-- ⚠️ Valor pequeno (R$ 8.596,84) para entregar a 767 km: o frete come a margem.
-- [PNCP](https://pncp.gov.br/app/editais/00394452000103/2027/1370) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1370/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16024106000252027)
+### 9. Jaú/SP · Escritório · nota 78 · ⚠️ Avaliar
+**AQUISIÇÃO DE MATERIAIS DE PAPELARIA E MATERIAIS DE APOIO ADMINISTRATIVO, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA EMEF DR. PÁDUA SALLES COM RECURSO DO TEMPO INTEGRAL**
+- MUNICIPIO DE JAHU (Municipal) · Pregão - Eletrônico 206/2026 · plataforma: **não informada**
+- Valor estimado: R$ 39.039,45 · 242 km · encerra **04/01/2027 08:29**
+- Itens: ASSENTO TIPO FUTON 110X50X10CM, CONFECCIONADO EM MATERIAL RE (20 UNIDADE); PLACA EVA COM BRILHO 40 X 60 CM DIVERSAS CORES (400 UNIDADE); TNT CORES SORTIDAS - ROLO 50 METROS X 1,4 METROS DE LARGURA (28 ROLO); ASSENTO TIPO FUTON 50X50X10CM, CONFECCIONADO EM MATERIAL RES (20 UNIDADE)
+- ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação.
+- [PNCP](https://pncp.gov.br/app/editais/46195079000154/2026/1248) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46195079000154/compras/2026/1248/arquivos/2)
 
-### 10. Felixlândia/MG · Escritório · nota 77 · ⚠️ Avaliar
-**Aquisição de materiais escolares para atender às necessidades do Departamento Municipal de Educação, durante o exercício de 2027, conforme prazo, características e demais condições constantes do termo de referência do ed**
-- MUNICIPIO DE FELIXLANDIA (Municipal) · Pregão - Eletrônico 38/2026 · plataforma: **Licitar Digital**
-- Valor estimado: R$ 154.114,07 · 542 km · encerra **05/01/2027 08:00**
-- Itens: - CADERNO ESPIRAL UNIVERSITÁRIO capa dura, mínimo 80 folhas  (1.680 Unidade); CAIXA DE LÁPIS DE COR 12 cores, com formato cilíndrico ou se (1.070 Caixa); CADERNO ESPIRAL DE 10 MATERIAS UNIVERSITÁRIO capa dura, 10 m (840 Unidade); CAIXA DE LÁPIS DE COR JUMBO com no mínimo 12 cores. Lápis de (250 Caixa)
-- ⚠️ Pede AMOSTRA do produto — custo de envio e risco de desclassificação. · ⚠️ Exige atestado de capacidade técnica (fornecimento anterior de produto parecido); a empresa ainda não tem.
-- [PNCP](https://pncp.gov.br/app/editais/17695032000151/2026/44) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/17695032000151/compras/2026/44/arquivos/1) · [plataforma da disputa](https://app2.licitardigital.com.br/pesquisa/122277)
-
-### 11. Santa Bárbara d'Oeste/SP · Pet · nota 74 · ⚠️ Avaliar
+### 10. Santa Bárbara d'Oeste/SP · Pet · nota 74 · ⚠️ Avaliar
 **Aquisição de leitor eletrônico de microchips e de microchips destinados à identificação individual de animais atendidos pelo Centro de Controle de Zoonoses.**
 - MUNICIPIO DE SANTA BARBARA D'OESTE (Municipal) · Pregão - Eletrônico 129/2026 · plataforma: **não informada**
 - Valor estimado: não informado · 340 km · encerra **14/01/2027 09:00**
 - Itens: LEITOR E COLETOR DE DADOS DE MICROCHIP DE IDENTIFICAÇÃO DE A (3 Unidade); MICROCHIP AGULHADO E ESTERELIZADO P/ IDENTIFICAÇÃO DE ANIMAI (4.000 Unidade)
 - ⚠️ Pede licença sanitária / autorização de funcionamento que a empresa não tem (pode valer só para parte dos itens). · ⚠️ Índice LC exigido (2) acima do informado no perfil — confira o balanço.
 - [PNCP](https://pncp.gov.br/app/editais/46422408000152/2026/741) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/46422408000152/compras/2026/741/arquivos/1)
+
+### 11. Rio de Janeiro/RJ · Escritório · nota 73 · ⚠️ Avaliar
+**Aquisição de materiais odontológicos de consumo: pontas de ultrassom CV Dentus e fibra ótica descartável para caneta laser MMOPTICS LD3, conforme TR 65/2026. Processo administrativo 64616.005385/2026-93.**
+- COMANDO DO EXERCITO (Federal) · Dispensa 25/2027 · plataforma: **Compras.gov.br**
+- Valor estimado: R$ 8.596,84 · 767 km · encerra **04/01/2027 08:00**
+- Itens: Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade); Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade); Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade); Ponteira Ultrassom Odontológico características adicionais:  (5 Unidade)
+- ⚠️ Valor pequeno (R$ 8.596,84) para entregar a 767 km: o frete come a margem.
+- [PNCP](https://pncp.gov.br/app/editais/00394452000103/2027/1370) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1370/arquivos/1) · [plataforma da disputa](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16024106000252027)
 
 ### 12. Minas Novas/MG · Pet · nota 73 · ⚠️ Avaliar
 **AQUISIÇÃO DE MEDICAMENTOS E INSUMOS DE USO VETERINÁRIO DESTINADOS À REALIZAÇÃO DE PROCEDIMENTO DE ESTERILIZAÇÃO CIRÚRGICA DE CÃES E GATOS NO MUNICÍPIO DE MINAS NOVAS/MG**
@@ -100,6 +99,6 @@ Busca de **01/01/2027 07:49** · PNCP · compras **municipais e estaduais** de p
 
 ## Onde as disputas acontecem
 
-não informada: 8 · Compras.gov.br: 4 · Licitar Digital: 3 · Portal de Compras Públicas: 3 · Outra (Licita…): 3 · BNC: 2 · compras.empro.com.br: 1 · BLL Compras: 1 · AMM Licita: 1
+não informada: 9 · Portal de Compras Públicas: 3 · Compras.gov.br: 3 · Outra (Licita…): 3 · Licitar Digital: 2 · BNC: 2 · compras.empro.com.br: 1 · BLL Compras: 1 · AMM Licita: 1
 
 _Triagem automática: confira sempre o edital antes de participar._
